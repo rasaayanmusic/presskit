@@ -21,8 +21,10 @@ A static one-page booking/press kit (EPK) for **RASAAYAN** (Chirag Anand), Pune-
 | `presskit/web/og-image.svg` | Editable source for the OG image |
 | `presskit/web/EDIT-MAP.md` | Every editable string + one-sitting placeholder checklist |
 | `presskit/web/preview-390.png`, `preview-1440.png`, `preview-full-390.png`, `preview-full-1440.png` | QA screenshots |
-| Live demo | https://6vlny9.csb.app/ (CodeSandbox, anonymous, free). One-time "Yes, proceed to preview" click. Editor: https://codesandbox.io/s/6vlny9 |
-| GitHub Pages deploy | **Not done** — no GitHub credentials in the build sandbox; needs a token from the artist |
+| Live site | **https://rasaayanmusic.github.io/presskit/** — GitHub Pages, deployed from `main` (auto-redeploys on push via `.github/workflows/pages.yml`) |
+| Repo | https://github.com/rasaayanmusic/presskit (public — backup of everything) |
+| Staging demo | https://6vlny9.csb.app/ (CodeSandbox) — superseded by the Pages URL |
+| GitHub Pages deploy | **Done** — note: deployed with the Pages *workflow* build type publishing `web/` as site root (legacy manual setting only accepts `/` or `/docs`; URL and behavior are identical to the spec's "main branch, /root") |
 | Text pass | **Not done** — artist reviews all copy after design approval |
 | Full QA battery | **Not done** — checklist in §8 |
 
@@ -119,7 +121,7 @@ Editing: search `EDIT:` comments in `index.html` — each editable text block is
    - Keyboard-only tab order; axe/Lighthouse: zero serious/critical
    - Contrast of every text block vs brightest shader state (u_pointer centered)
    - Outbound links: target=_blank rel=noopener; zero console errors/404s
-4. **GitHub Pages deploy** (repo Settings → Pages → main branch → /root) + local preview commands (`cd presskit/web && python3 -m http.server 8080`) + fill `canonical`/`og:url`/JSON-LD url with the live URL.
+4. **GitHub Pages deploy — DONE.** Live at https://rasaayanmusic.github.io/presskit/ (repo: rasaayanmusic/presskit, `main`). `canonical`/`og:url`/JSON-LD url filled; og:image/twitter:image absolute. Local preview: `cd presskit/web && python3 -m http.server 8080`.
 5. **Hand-off package:** itemized KB breakdown · placeholder checklist · deploy URL + preview commands · six-line v2 note (u_energy → WebAudio AnalyserNode; user-gesture required for `AudioContext.resume()`; hosted-mix analysis needs CORS + `crossOrigin="anonymous"` on the audio element; FFT bins → u_energy scalar; AnalyserNode `getByteFrequencyData` per frame; keep u_energy = 0.0 until the gesture gate exists) · final screenshots at 390px and 1440px.
 
 **Definition of done:** full kit renders with JS and WebGL disabled · reduced-motion static and readable · text passes AA over brightest shader state · < 200 KB, zero external requests · zero invented facts, all placeholders listed · no accent colour, no framework, no paid service, no audio · `u_energy` present and 0.0 · deployed to a live GitHub Pages URL.

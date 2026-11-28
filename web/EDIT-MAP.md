@@ -92,7 +92,7 @@ Note: Soy Como Soy has two confirmed EPK nights (13 Mar 2026 warm-up for calmcho
 - [ ] BUNKER — role
 - [ ] Watch 1 — duration
 - [ ] Watch 2 — duration
-- [ ] Deploy URL (canonical + og:url — fill after GitHub Pages is live)
+- [x] Deploy URL (canonical + og:url — **filled: https://rasaayanmusic.github.io/presskit/**)
 
 ## Decisions I made for you (change freely)
 - Positioning: house / live-AV edition (matches spec section 02 list). Open-format kit (SWIG, Zomaland, Westin, Onyx) left out — no slot in the web spec.
