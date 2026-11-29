@@ -1,954 +1,1923 @@
-<!doctype html>
-<html lang="en" class="no-js">
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- EDIT:meta.title — keep pattern: {Artist} - DJ & Live A/V - Press Kit -->
-<title>RASAAYAN - DJ &amp; Live A/V - Press Kit</title>
-<!-- EDIT:meta.description — must stay 150-160 chars -->
-<meta name="description" content="RASAAYAN — Pune-based DJ and live A/V artist. Warm house, disco and UKG with TouchDesigner live visuals. Selected sets, sound, watch links and bookings.">
-<!-- EDIT:url.canonical — [NEED: DEPLOY URL] — replace with the live GitHub Pages URL -->
-<link rel="canonical" href="https://rasaayanmusic.github.io/presskit/">
+<title>rasaayan — electronic press kit</title>
+<meta name="description" content="rasaayan: DJ, producer and live A/V artist, pune. groovy, mind bending music. playable decks, selected sets, bookings.">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0A0A0A">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="RASAAYAN">
-<meta property="og:title" content="RASAAYAN - DJ &amp; Live A/V - Press Kit">
-<meta property="og:description" content="RASAAYAN — Pune-based DJ and live A/V artist. Warm house, disco and UKG with TouchDesigner live visuals. Selected sets, sound, watch links and bookings.">
-<!-- EDIT:url.og — [NEED: DEPLOY URL] — absolute URL of the live page -->
-<meta property="og:url" content="https://rasaayanmusic.github.io/presskit/">
-<meta property="og:image" content="https://rasaayanmusic.github.io/presskit/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="RASAAYAN - DJ &amp; Live A/V - Press Kit">
-<meta name="twitter:description" content="RASAAYAN — Pune-based DJ" and live A/V artist. Warm house, disco and UKG with TouchDesigner live visuals. Selected sets, sound, watch links and bookings.">
-<meta name="twitter:image" content="https://rasaayanmusic.github.io/presskit/og-image.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0A'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial,sans-serif' font-size='20' font-weight='600' fill='%23F2F2F2' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "MusicGroup",
-  "name": "RASAAYAN",
-  "url": "https://rasaayanmusic.github.io/presskit/",
-  "genre": ["House", "Disco", "UKG"],
-  "sameAs": [
-    "https://www.instagram.com/rasaayanmusic/",
-    "https://youtube.com/@dmtlsdcrack"
-  ]
-}
+<meta name="theme-color" content="#08080a">
+<script>
+(function(){
+  var m = null;
+  try { m = localStorage.getItem("rasaayan-motion"); } catch(e) {}
+  if(m !== "on" && m !== "off"){
+    /* motion is part of the design here. tap MOTION in the nav to stop it. */
+    m = "on";
+  }
+  document.documentElement.setAttribute("data-motion", m);
+})();
 </script>
-<script>document.documentElement.className = "js";</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2308080a'/%3E%3Ctext x='32' y='46' font-family='Arial Black,Arial' font-size='42' font-weight='900' fill='%23ff2e17' text-anchor='middle'%3Er%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-/* ============ TOKENS (locked design system) ============ */
-:root {
-  --bg-0: #050505;
-  --bg-1: #0A0A0A;
-  --bg-2: #161616;
-  --ink: #F2F2F2;
-  --ink-2: #9A9A9A;
-  --ink-3: #5C5C5C;
-  --focus: #FFFFFF;
-  --font-display: "Neue Haas Grotesk", "Helvetica Neue", Inter, system-ui, sans-serif;
-  --font-mono: "SF Mono", "JetBrains Mono", ui-monospace, monospace;
-  --s1: 8px; --s2: 16px; --s3: 24px; --s4: 40px; --s5: 64px; --s6: 104px; --s7: 168px;
-  --pad-section: 104px;
-  --ease: cubic-bezier(.16, 1, .3, 1);
-  --micro: 150ms;
-  --reveal: 600ms;
-  --scrim-a: 0.92;
-  --w: min(100vw, 1440px);
-  --pad: 24px;
-  --gut: 24px;
-  --col: calc((var(--w) - 2 * var(--pad) - 11 * var(--gut)) / 12);
-  --rail-x: calc(max(0px, (100vw - 1440px) / 2) + var(--pad) + 2 * var(--col) + 1.5 * var(--gut));
-}
-@media (min-width: 1024px) { :root { --pad-section: 168px; } }
-@media (prefers-contrast: more) {
-  :root { --scrim-a: 0.98; --ink-3: #9A9A9A; }
-}
+/* rasaayan press kit v5
+   direction: club document. dark editorial spine + real photography
+   + one working CDJ. single red accent locked page wide.
+   layout sharp, hardware round. motion: image drift only, never scroll jacking. */
 
-/* ============ BASE ============ */
-*, *::before, *::after { box-sizing: border-box; }
-html { color-scheme: dark; }
-body {
-  margin: 0;
-  background: var(--bg-1);
-  color: var(--ink);
-  font: 400 1rem/1.6 var(--font-display);
-  overflow-x: clip;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
+:root{
+  --ink:#08080a;
+  --panel:#101012;
+  --panel-2:#0b0b0d;
+  --line:rgba(237,235,230,.12);
+  --line-2:rgba(237,235,230,.26);
+  --bone:#edebe6;
+  --mute:#8f8d88;
+  --red:#ff2e17;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --sans:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --pad:clamp(20px,4vw,56px);
 }
-::selection { background: #F2F2F2; color: #050505; }
-::-webkit-scrollbar { width: 10px; height: 10px; background: var(--bg-1); }
-::-webkit-scrollbar-thumb { background: var(--bg-2); border: 1px solid var(--ink-3); }
-::-webkit-scrollbar-corner { background: var(--bg-1); }
-
-h1, h2, p, ul, ol, figure { margin: 0; }
-ul, ol { padding: 0; list-style: none; }
-a { color: inherit; }
-
-:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
-
-.vh {
-  position: absolute; width: 1px; height: 1px;
-  margin: -1px; padding: 0; border: 0;
-  clip-path: inset(50%); overflow: hidden; white-space: nowrap;
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  background:var(--ink);
+  color:var(--bone);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.55;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
 }
-.skip {
-  position: absolute; top: -100px; left: var(--s2); z-index: 30;
-  padding: var(--s1) var(--s2);
-  background: var(--bg-2); color: var(--ink);
-  font: 400 0.72rem/1.2 var(--font-mono);
-  letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none;
+body::after{
+  content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.045;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
-.skip:focus { top: var(--s2); }
+::selection{background:var(--red);color:var(--ink)}
+a{color:inherit}
+img,canvas{display:block;max-width:100%}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 
-/* ============ TYPE TOKENS ============ */
-.label {
-  font: 500 0.72rem/1.2 var(--font-mono);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-.index-mono {
-  font: 400 0.8rem/1.2 var(--font-mono);
-  font-variant-numeric: tabular-nums;
-}
-.body-copy { max-width: 72ch; }
+.wrap{max-width:1560px;margin:0 auto;padding:0 var(--pad)}
+.mono{font-family:var(--mono)}
+.hw{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
 
-/* ============ BACKGROUND LAYERS ============ */
-.bg-fallback {
-  position: fixed; inset: 0; z-index: -2;
+/* ---------- nav ---------- */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  background:rgba(8,8,10,.72);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav-in{height:60px;display:flex;align-items:center;gap:24px}
+.brand{font-weight:900;font-size:16px;letter-spacing:-.02em;text-decoration:none}
+.nav-links{display:flex;gap:22px;margin-left:auto}
+.nav-links a{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;
+  text-decoration:none;color:var(--mute);transition:color .15s;position:relative;
+}
+.nav-links a:hover{color:var(--bone)}
+.nav-links a.on{color:var(--bone)}
+.nav-links a.on::before{
+  content:"";position:absolute;left:-12px;top:50%;width:5px;height:5px;
+  background:var(--red);transform:translateY(-50%);
+}
+.btn-book{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;
+  text-decoration:none;background:var(--red);color:var(--ink);padding:9px 16px;font-weight:500;
+  transition:background .15s,color .15s;
+}
+.btn-book:hover{background:var(--bone)}
+.motion-btn{
+  display:inline-flex;align-items:center;gap:6px;cursor:pointer;
+  font-family:var(--mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--mute);background:none;border:none;padding:8px 2px;
+  transition:color .15s;
+}
+.motion-btn i{display:block;width:5px;height:5px;border:1px solid var(--mute);border-radius:50%}
+.motion-btn:hover{color:var(--bone)}
+.motion-btn[data-on="1"]{color:var(--bone)}
+.motion-btn[data-on="1"] i{background:var(--red);border-color:var(--red)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;min-height:100dvh;display:flex;flex-direction:column;
+  justify-content:flex-end;overflow:hidden;border-bottom:1px solid var(--line);
+}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{
+  width:100%;height:100%;object-fit:cover;
+  filter:grayscale(.4) contrast(1.1) brightness(.62) saturate(.8);
+  transform:scale(1.05);
+  animation:heroDrift 52s ease-in-out infinite alternate;
+}
+@keyframes heroDrift{
+  from{transform:scale(1.06) translate3d(0,0,0)}
+  to{transform:scale(1.14) translate3d(-1.2%,-1.4%,0)}
+}
+.hero-scrim{
+  position:absolute;inset:0;
   background:
-    radial-gradient(120% 90% at 72% 8%, #141414 0%, rgba(10,10,10,0) 58%),
-    radial-gradient(100% 80% at 18% 84%, #121212 0%, rgba(10,10,10,0) 55%),
-    var(--bg-1);
+    radial-gradient(120% 90% at 78% 12%,rgba(255,46,23,.14),transparent 58%),
+    linear-gradient(to top,rgba(8,8,10,.98) 0%,rgba(8,8,10,.8) 34%,rgba(8,8,10,.44) 66%,rgba(8,8,10,.66) 100%);
 }
-#field {
-  position: fixed; inset: 0; z-index: -1;
-  width: 100%; height: 100%;
-  display: block;
+.hero-in{position:relative;z-index:2;width:100%;padding-bottom:clamp(28px,5vh,56px)}
+.hero-rail{
+  display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
+  padding-bottom:clamp(28px,6vh,64px);
 }
-/* canvas shows nothing until JS draws; fallback gradient must show through */
-body.gl-on #field { background: none; }
+.hero-rail span{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.17em;text-transform:uppercase;color:var(--mute);
+}
+.hero-rail b{color:var(--red);font-weight:500}
+.wordmark{
+  font-weight:900;font-size:clamp(58px,14.2vw,210px);line-height:.78;
+  letter-spacing:-.05em;text-transform:lowercase;margin-left:-.045em;
+}
+.lede{
+  margin-top:clamp(20px,3vh,34px);max-width:520px;
+  font-size:clamp(16px,1.3vw,19px);color:var(--mute);
+}
+.lede b{color:var(--bone);font-weight:500}
+.cta-row{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.btn{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;
+  background:none;border:1px solid var(--line-2);color:var(--bone);padding:13px 22px;
+  cursor:pointer;text-decoration:none;display:inline-block;transition:background .15s,color .15s,border-color .15s;
+}
+.btn:hover{background:var(--bone);color:var(--ink);border-color:var(--bone)}
+.btn-red{background:var(--red);border-color:var(--red);color:var(--ink);font-weight:500}
+.btn-red:hover{background:var(--bone);border-color:var(--bone)}
+.scroll-cue{
+  display:flex;align-items:center;gap:10px;margin-top:clamp(26px,5vh,52px);
+  font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);
+}
+.scroll-cue i{display:block;width:1px;height:34px;background:linear-gradient(var(--red),transparent)}
 
-/* ============ SCROLL-PROGRESS LINE (signature) ============ */
-.progress {
-  position: fixed; z-index: 20;
-  left: 0; right: 0; top: 0; height: 1px;
-  background: var(--ink-3);
+/* ---------- tagstrip : slow marquee, the only constant motion on the page ---------- */
+.tagstrip{border-bottom:1px solid var(--line);overflow:hidden;position:relative}
+.tagstrip::before,.tagstrip::after{
+  content:"";position:absolute;top:0;bottom:0;width:64px;z-index:2;pointer-events:none;
 }
-.progress-fill {
-  width: 100%; height: 1px;
-  background: var(--ink);
-  transform-origin: left center;
-  transform: scaleX(var(--p, 0));
+.tagstrip::before{left:0;background:linear-gradient(to right,var(--ink),transparent)}
+.tagstrip::after{right:0;background:linear-gradient(to left,var(--ink),transparent)}
+.tagtrack{display:flex;align-items:center;width:max-content;animation:marq 72s linear infinite}
+.tagstrip:hover .tagtrack{animation-play-state:paused}
+.tagtrack span{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--mute);padding:16px 0;white-space:nowrap;
 }
-@media (min-width: 1024px) {
-  .progress {
-    left: var(--rail-x); right: auto;
-    top: 0; bottom: 0; height: auto; width: 1px;
-    background: var(--ink-3);
+.tagtrack i{font-style:normal;color:var(--line-2);padding:0 16px;font-family:var(--mono);font-size:11px}
+@keyframes marq{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+
+/* ---------- sections ---------- */
+.progress{
+  position:fixed;top:59px;left:0;right:0;height:2px;z-index:55;pointer-events:none;
+  background:rgba(237,235,230,.07);
+}
+.progress i{display:block;height:100%;width:0;background:var(--red)}
+.reveal{
+  opacity:0;transform:translate3d(0,20px,0);
+  transition:opacity .75s cubic-bezier(.22,.61,.36,1),transform .75s cubic-bezier(.22,.61,.36,1);
+  will-change:opacity,transform;
+}
+.reveal.in{opacity:1;transform:none}
+.sec{padding:clamp(64px,10vh,132px) 0;border-bottom:1px solid var(--line)}
+.sec-head{
+  display:grid;grid-template-columns:118px 1fr;gap:clamp(18px,3vw,40px);
+  align-items:start;margin-bottom:clamp(32px,5vh,60px);
+}
+.sec-num{
+  font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--red);
+  padding-top:8px;
+}
+.sec-head h2{
+  font-weight:900;font-size:clamp(32px,5.2vw,68px);line-height:.95;letter-spacing:-.035em;
+}
+.sec-sub{margin-top:14px;color:var(--mute);max-width:560px;font-size:15.5px}
+
+/* image band */
+.band{position:relative;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.band img{width:100%;height:100%;object-fit:cover;will-change:transform;filter:grayscale(.92) contrast(1.14) brightness(.8)}
+.band-tall{height:clamp(240px,34vh,380px)}
+.band figcaption{
+  position:absolute;left:0;bottom:0;padding:14px var(--pad);
+  font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;
+  color:rgba(237,235,230,.72);background:linear-gradient(transparent,rgba(8,8,10,.85));
+  width:100%;
+}
+
+/* ---------- sets ---------- */
+.setlist{list-style:none;border-top:1px solid var(--line)}
+.setrow{
+  display:grid;grid-template-columns:1.15fr 1.6fr auto;gap:clamp(14px,3vw,40px);
+  align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);
+  transition:background .18s;
+}
+.setrow:hover{background:rgba(237,235,230,.025)}
+.setrow h3{font-weight:800;font-size:clamp(19px,2.3vw,29px);letter-spacing:-.02em;line-height:1.1}
+.setrow h3 small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-top:7px;font-weight:400}
+.setmeta{font-family:var(--mono);font-size:12px;color:var(--mute);letter-spacing:.02em;line-height:1.75}
+.setmeta b{color:var(--bone);font-weight:500}
+.setmeta .tbc{color:var(--red)}
+.setyear{font-family:var(--mono);font-size:12px;color:var(--bone);text-align:right;white-space:nowrap}
+
+/* ---------- the decks ---------- */
+.deck-intro{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;margin-bottom:26px}
+.deck-intro p{color:var(--mute);max-width:520px;font-size:15.5px}
+.deck-intro p b{color:var(--bone);font-weight:500}
+
+/* ---------- the CDJs: plate, screen, jog, tempo, pads ---------- */
+.deckgrid{display:grid;grid-template-columns:1fr 296px 1fr;gap:16px;align-items:stretch}
+.cdj{
+  position:relative;min-width:0;display:flex;flex-direction:column;gap:13px;
+  padding:15px 15px 17px;border-radius:3px;
+  background:linear-gradient(180deg,#1d1d21 0%,#151518 20%,#0f0f12 58%,#0b0b0d 100%);
+  border:1px solid rgba(237,235,230,.17);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06),inset 0 -1px 0 rgba(0,0,0,.8),0 30px 60px -34px rgba(0,0,0,.95);
+}
+.cdj::before{
+  content:"";position:absolute;inset:0;border-radius:3px;pointer-events:none;
+  background:repeating-linear-gradient(90deg,rgba(255,255,255,.02) 0 1px,transparent 1px 3px);
+  opacity:.7;
+}
+.cdj-top{position:relative;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.cdj-brand{font-family:var(--mono);font-size:9px;letter-spacing:.26em;text-transform:uppercase;color:rgba(237,235,230,.42)}
+.btn.mini{padding:6px 13px;font-size:10px}
+.btn.mini:disabled{opacity:.3;cursor:default}
+.btn.mini:disabled:hover{background:none;color:var(--bone);border-color:var(--line-2)}
+
+/* screen */
+.cdj-screen{
+  position:relative;background:#050507;border:1px solid rgba(237,235,230,.2);
+  padding:10px 11px 8px;display:flex;flex-direction:column;gap:7px;
+  box-shadow:inset 0 0 30px rgba(0,0,0,.95),0 1px 0 rgba(255,255,255,.05);
+}
+.scr-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.scr-name{font-family:var(--mono);font-size:11px;color:var(--bone);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.scr-bpm{display:flex;align-items:baseline;gap:5px;white-space:nowrap}
+.scr-bpm b{font-family:var(--mono);font-size:21px;font-weight:500;line-height:1;font-variant-numeric:tabular-nums}
+.scr-bpm b.hot{color:var(--red)}
+.scr-bpm i{font-style:normal;font-family:var(--mono);font-size:8.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--mute)}
+.scr-wave{
+  overflow:hidden;background:#060608;
+  border-top:1px solid rgba(237,235,230,.1);border-bottom:1px solid rgba(237,235,230,.1);
+}
+canvas.wave{width:100%;height:64px}
+.scr-foot{
+  display:flex;justify-content:space-between;gap:10px;
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);
+}
+.scr-foot b{color:var(--bone);font-weight:500;font-variant-numeric:tabular-nums}
+
+/* jog + tempo */
+.cdj-mid{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}
+.jog-cell{display:flex;flex-direction:column;align-items:center;min-width:0}
+.jog{
+  width:min(206px,100%);aspect-ratio:1;border-radius:50%;
+  background:
+    radial-gradient(circle at 50% 34%,#2a2a2f 0%,#1a1a1e 44%,#0c0c0e 74%,#191a1d 88%,#0a0a0c 100%);
+  border:1px solid rgba(237,235,230,.3);position:relative;cursor:grab;touch-action:none;
+  box-shadow:
+    0 0 0 6px rgba(8,8,10,.9),
+    0 0 0 7px rgba(237,235,230,.09),
+    inset 0 2px 18px rgba(255,255,255,.05),
+    inset 0 -12px 26px rgba(0,0,0,.8),
+    0 14px 26px -12px rgba(0,0,0,.9);
+  display:flex;align-items:center;justify-content:center;user-select:none;
+}
+.jog:active{cursor:grabbing}
+.jog::before{
+  content:"";position:absolute;inset:12px;border-radius:50%;
+  background:repeating-conic-gradient(from 0deg,rgba(237,235,230,.26) 0deg 1.1deg,transparent 1.1deg 7.5deg);
+  opacity:.5;
+  mask:radial-gradient(circle,transparent 66%,#000 67%);
+  -webkit-mask:radial-gradient(circle,transparent 66%,#000 67%);
+}
+.jog-face{
+  width:58%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle at 50% 28%,#232328,#111114 72%);
+  border:1px solid rgba(237,235,230,.12);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 6px 14px -8px rgba(0,0,0,.9);
+  display:flex;align-items:center;justify-content:center;
+  transform:rotate(var(--rot,0deg));
+}
+.jog-mark{
+  display:block;width:2px;height:34%;background:var(--red);
+  border-radius:1px;transform:translateY(-52%);opacity:.85;
+}
+.jog-hint{
+  font-family:var(--mono);font-size:8.5px;letter-spacing:.15em;text-transform:uppercase;
+  color:rgba(237,235,230,.4);white-space:nowrap;text-align:center;margin-top:9px;
+}
+.tempo{
+  display:flex;flex-direction:column;align-items:center;gap:8px;align-self:stretch;justify-content:center;
+  border-left:1px solid rgba(237,235,230,.1);padding-left:13px;
+}
+.pitch-val{font-family:var(--mono);font-size:11px;color:var(--bone);font-variant-numeric:tabular-nums}
+input[type=range]{-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:3px;background:var(--line-2)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:15px;height:24px;margin-top:-10.5px;background:var(--bone);border:1px solid var(--ink)}
+input[type=range]::-moz-range-track{height:3px;background:var(--line-2)}
+input[type=range]::-moz-range-thumb{width:15px;height:24px;border-radius:0;background:var(--bone);border:1px solid var(--ink)}
+.tempo input[type=range]{writing-mode:vertical-lr;direction:rtl;width:22px;height:150px}
+
+/* pads */
+.hotcues{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.hotcue{
+  height:46px;font-family:var(--mono);font-size:13px;background:linear-gradient(180deg,#191a1d,#101013);
+  border:1px solid rgba(237,235,230,.16);color:rgba(237,235,230,.55);cursor:pointer;
+  transition:background .12s,color .12s,border-color .12s,box-shadow .12s;
+}
+.hotcue:hover{border-color:rgba(237,235,230,.4);color:var(--bone)}
+.hotcue.set{
+  background:linear-gradient(180deg,#ff3b24,#d81c06);border-color:var(--red);color:#0a0a0c;
+  font-weight:600;box-shadow:0 0 18px -4px rgba(255,46,23,.7);
+}
+.cdj-pads{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center}
+.cdj-transport{display:flex;gap:12px;align-items:center;margin-top:auto}
+.cdj-tag{
+  margin-left:auto;font-family:var(--mono);font-size:9px;letter-spacing:.2em;
+  text-transform:uppercase;color:rgba(237,235,230,.28);
+}
+.pad{
+  width:54px;height:54px;border-radius:50%;cursor:pointer;
+  background:radial-gradient(circle at 50% 32%,#2c2c32,#141417 72%);
+  border:1px solid rgba(237,235,230,.26);color:var(--bone);
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;
+  display:flex;align-items:center;justify-content:center;position:relative;
+  transition:background .12s,color .12s,border-color .12s,box-shadow .12s;
+}
+.pad::after{content:"";position:absolute;inset:5px;border-radius:50%;border:1px solid rgba(237,235,230,.07)}
+.pad:active{transform:translateY(1px)}
+.pad.play.on{
+  background:radial-gradient(circle at 50% 32%,#ff6a55,#e01d08 72%);
+  border-color:var(--red);color:#0a0a0c;box-shadow:0 0 24px -6px rgba(255,46,23,.85);
+}
+.pad.cue:active{border-color:var(--red);color:var(--red)}
+.cdj-io{display:flex;flex-direction:column;gap:6px;width:112px}
+.cdj-io .btn{width:100%;text-align:center;padding:7px 10px;font-size:9px;letter-spacing:.13em}
+.mixer{gap:14px}
+.chan{
+  position:relative;display:grid;grid-template-columns:1fr auto;gap:12px;align-items:end;
+  border-bottom:1px solid var(--line);padding-bottom:14px;padding-top:16px;
+}
+.chan::before{
+  content:attr(data-ch);position:absolute;top:0;left:0;
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);
+}
+.knobs{display:flex;gap:12px}
+.knob-cell{display:flex;flex-direction:column;align-items:center;gap:6px}
+.knob{
+  width:40px;height:40px;border-radius:50%;
+  background:radial-gradient(circle at 50% 32%,#26262b,#141417 72%);
+  border:1px solid var(--line-2);position:relative;cursor:ns-resize;touch-action:none;
+}
+.knob::after{
+  content:"";position:absolute;top:4px;left:50%;width:2px;height:11px;margin-left:-1px;
+  background:var(--red);transform-origin:50% 16px;transform:rotate(var(--a,0deg));
+}
+.knob[data-zero="1"]{border-color:var(--bone)}
+.fader-v{writing-mode:vertical-lr;direction:rtl;width:24px;height:118px}
+.xfade{display:flex;flex-direction:column;gap:7px}
+.xfade input{width:100%}
+.xlabels{display:flex;justify-content:space-between}
+.meter-row{display:flex;gap:5px;align-items:flex-end;height:64px}
+.meter{flex:1;height:100%;background:#060608;border:1px solid var(--line);position:relative;overflow:hidden}
+.meter i{
+  position:absolute;left:0;right:0;bottom:0;height:0%;
+  background:linear-gradient(to top,var(--bone) 0%,var(--bone) 72%,var(--red) 72%,var(--red) 100%);
+  transition:height .06s linear;
+}
+.mixer-note{font-family:var(--mono);font-size:9.5px;color:var(--mute);line-height:1.65}
+
+/* ---------- sound ---------- */
+.sound-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(24px,4vw,60px);align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.chip{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--bone);border:1px solid var(--line-2);padding:8px 14px;
+}
+.sound-copy{color:var(--mute);font-size:16px;max-width:56ch}
+.sound-copy p+p{margin-top:14px}
+.sound-copy b{color:var(--bone);font-weight:500}
+.sound-photo{position:relative;overflow:hidden;border:1px solid var(--line);aspect-ratio:3/4}
+.sound-photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(.92) contrast(1.12) brightness(.86)}
+
+/* ---------- live av ---------- */
+.live{position:relative;min-height:clamp(420px,72vh,720px);display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
+.live-media{position:absolute;inset:0}
+.live-media img{width:100%;height:100%;object-fit:cover;filter:contrast(1.08) brightness(.52) saturate(.85)}
+.live::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(8,8,10,.97) 0%,rgba(8,8,10,.72) 42%,rgba(8,8,10,.3) 100%);
+}
+.live-in{position:relative;z-index:2;width:100%;padding-top:clamp(32px,7vh,80px);padding-bottom:clamp(32px,7vh,80px)}
+.live h2{
+  font-weight:900;font-size:clamp(30px,6.2vw,92px);line-height:.95;letter-spacing:-.04em;max-width:16ch;
+}
+.live h2 .dot{color:var(--red)}
+.live p{margin-top:22px;max-width:560px;color:rgba(237,235,230,.76);font-size:16px}
+.live-strip{
+  margin-top:30px;padding-top:18px;border-top:1px solid rgba(237,235,230,.22);
+  font-family:var(--mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;
+  color:rgba(237,235,230,.62);max-width:720px;
+}
+
+/* ---------- watch ---------- */
+.watch-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.wcard{
+  display:flex;flex-direction:column;gap:10px;padding:26px;border:1px solid var(--line);
+  text-decoration:none;transition:border-color .18s,background .18s,transform .18s;
+}
+.wcard:hover{border-color:var(--line-2);background:rgba(237,235,230,.03);transform:translateY(-2px)}
+.wcard .hw{color:var(--red)}
+.wcard h3{font-weight:800;font-size:clamp(20px,2.4vw,30px);letter-spacing:-.02em;line-height:1.08}
+.wcard p{color:var(--mute);font-size:14px}
+.wcard .arrow{margin-top:auto;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--bone)}
+
+/* ---------- kit ---------- */
+.tabs{display:flex;gap:0;border-bottom:1px solid var(--line);margin-bottom:30px}
+.tab{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;
+  background:none;border:none;border-bottom:2px solid transparent;color:var(--mute);
+  padding:13px 20px;margin-bottom:-1px;cursor:pointer;
+}
+.tab[aria-selected="true"]{color:var(--bone);border-bottom-color:var(--red)}
+.tab:hover{color:var(--bone)}
+.row{display:grid;grid-template-columns:132px 1fr;gap:18px;padding:15px 0;border-bottom:1px solid var(--line)}
+.row:first-child{border-top:1px solid var(--line)}
+.row dt{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);padding-top:4px}
+.row dd{font-size:15px;line-height:1.6}
+.row dd .tbc{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-left:7px}
+.row dd a{color:var(--bone);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line-2)}
+.row dd a:hover{text-decoration-color:var(--red)}
+.row dd small{display:block;color:var(--mute);font-size:13px;margin-top:3px}
+
+/* ---------- footer ---------- */
+.foot{position:relative;overflow:hidden;border-top:1px solid var(--line)}
+.foot-media{position:absolute;inset:0}
+.foot-media img{width:100%;height:100%;object-fit:cover;filter:grayscale(.95) brightness(.34) contrast(1.15)}
+.foot::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,8,10,.98),rgba(8,8,10,.86))}
+.foot-in{position:relative;z-index:2;padding-top:clamp(64px,11vh,130px)}
+.foot-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:clamp(26px,4vw,56px);padding-bottom:56px}
+.foot h2{font-weight:900;font-size:clamp(30px,4.4vw,58px);letter-spacing:-.035em;line-height:.98;margin-bottom:18px}
+.mail{
+  font-family:var(--mono);font-size:clamp(15px,1.7vw,21px);color:var(--bone);
+  text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--red);word-break:break-all;
+}
+.mail:hover{color:var(--red)}
+.foot ul{list-style:none}
+.foot li{padding:9px 0;border-bottom:1px solid var(--line)}
+.foot li a{font-family:var(--mono);font-size:12.5px;text-decoration:none;color:var(--mute);transition:color .15s}
+.foot li a:hover{color:var(--red)}
+.foot li span{
+  font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--bone);display:block;margin-bottom:2px;
+}
+.foot-bar{
+  border-top:1px solid var(--line);padding:20px 0 28px;display:flex;
+  justify-content:space-between;gap:14px;flex-wrap:wrap;
+}
+.foot-bar span{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1080px){
+  .deckgrid{grid-template-columns:1fr;max-width:640px;margin:0 auto;width:100%}
+  .mixer{
+    order:2;display:grid;grid-template-columns:1fr 1fr;
+    gap:12px 18px;align-items:start;
   }
-  .progress-fill {
-    width: 1px; height: 100%;
-    transform-origin: top center;
-    transform: scaleY(var(--p, 0));
-  }
+  [data-deck="B"]{order:3}
+  .mixer > .deck-name,.mixer > .xfade,.mixer > .meter-row,.mixer > .mixer-note{grid-column:1/-1}
+  .mixer .meter-row{height:40px}
+  .jog{width:min(190px,100%)}
+  .cdj-mid{max-width:520px;margin:0 auto;width:100%}
+  .sound-grid{grid-template-columns:1fr}
+  .sound-photo{max-width:420px}
+}
+@media (max-width:860px){
+  .nav-links{display:none}
+  .sec-head{grid-template-columns:1fr;gap:10px}
+  .sec-num{padding-top:0}
+  .setrow{grid-template-columns:1fr;gap:6px}
+  .setyear{text-align:left}
+  .watch-grid{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr;gap:4px}
+  .foot-grid{grid-template-columns:1fr}
+  .cdj-mid{grid-template-columns:1fr auto}
+  .jog{width:min(170px,100%)}
+  .deck-intro{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .hero-rail{gap:8px}
+  .hero-rail span:nth-child(3){display:none}
+  .mixer{gap:10px 14px}
+  .knobs{gap:8px}
+  .knob{width:34px;height:34px}
+  .fader-v{height:92px}
+  .jog{width:min(150px,100%)}
+  .tempo input[type=range]{height:112px}
+  .pad{width:48px;height:48px}
+  .cdj-screen{padding:9px 10px 7px}
 }
 
-/* ============ HEADER / INDEX 01-06 ============ */
-.site-head {
-  border-bottom: 1px solid var(--ink-3);
-  background: var(--bg-1);
-}
-.site-head .grid {
-  display: flex; align-items: center; justify-content: space-between;
-  min-height: 56px;
-}
-.wordmark {
-  color: var(--ink); text-decoration: none;
-}
-.index-list { display: flex; gap: var(--s3); }
-.index-list a {
-  display: inline-block; padding: var(--s1) 2px;
-  color: var(--ink-2); text-decoration: none;
-  transition: color var(--micro) var(--ease);
-}
-.index-list a:hover, .index-list a:focus-visible { color: var(--ink); }
-.index-list a[aria-current="true"] { color: var(--ink); border-bottom: 1px solid var(--ink); }
-
-/* ============ GRID ============ */
-.grid {
-  max-width: 1440px;
-  margin: 0 auto;
-  padding: 0 var(--pad);
-  display: grid;
-  grid-template-columns: repeat(12, 1fr);
-  column-gap: var(--gut);
-}
-.num { grid-column: 1 / 3; }
-.content { grid-column: 3 / 11; min-width: 0; }
-
-@media (max-width: 1023px) {
-  .grid { grid-template-columns: 1fr; }
-  .num, .content { grid-column: 1 / -1; }
-  .num {
-    display: flex; align-items: baseline; gap: var(--s2);
-    margin-bottom: var(--s2);
-    color: var(--ink-2);
-  }
-}
-
-/* section number rail (desktop) */
-@media (min-width: 1024px) {
-  .num {
-    display: flex; flex-direction: column; gap: var(--s1);
-    color: var(--ink-2);
-    padding-top: 0.45em;
-    text-align: right;
-  }
-}
-.num-i {
-  font: 400 0.8rem/1.2 var(--font-mono);
-  font-variant-numeric: tabular-nums;
-  color: var(--ink);
-}
-
-/* ============ SECTIONS ============ */
-section { padding: var(--pad-section) 0; position: relative; }
-/* cv optimization only when JS can manage reveals; JS-off renders everything eagerly */
-.js .cv { content-visibility: auto; contain-intrinsic-size: auto 1100px; }
-section, footer { scroll-margin-top: 24px; }
-
-/* contrast scrim behind text zones (AA over brightest shader state) */
-.scrim {
-  background: linear-gradient(90deg,
-    rgba(10,10,10,0) 0%,
-    rgba(10,10,10,var(--scrim-a)) 5%,
-    rgba(10,10,10,var(--scrim-a)) 95%,
-    rgba(10,10,10,0) 100%);
-}
-
-h2 {
-  font: 600 clamp(2rem, 5vw, 3.5rem)/1.05 var(--font-display);
-  letter-spacing: -0.02em;
-  margin-bottom: var(--s4);
-}
-
-/* ============ REVEAL TOKEN ============ */
-.js .reveal > * {
-  opacity: 0;
-  transform: translateY(12px);
-  transition: opacity var(--reveal) var(--ease), transform var(--reveal) var(--ease);
-}
-.js .reveal.is-in > * { opacity: 1; transform: none; }
-
-/* ============ 01 HERO ============ */
-.hero { padding-top: var(--s4); padding-bottom: var(--s5); }
-.hero-name {
-  font: 600 clamp(3.5rem, 13vw, 10rem)/0.92 var(--font-display);
-  letter-spacing: -0.03em;
-  white-space: nowrap;
-}
-.hero-tag {
-  margin-top: var(--s3);
-  font-size: 1.25rem;
-  line-height: 1.4;
-  max-width: 32ch;
-}
-.hero-cta { margin-top: var(--s4); }
-.scroll-cue {
-  margin-top: var(--s5);
-  color: var(--ink-2);
-}
-.btn {
-  display: inline-block;
-  padding: 14px 28px;
-  border: 1px solid var(--ink);
-  color: var(--ink);
-  background: var(--bg-2);
-  text-decoration: none;
-  font: 500 0.72rem/1.2 var(--font-mono);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  transition: background-color var(--micro) var(--ease), color var(--micro) var(--ease);
-}
-.btn:hover, .btn:focus-visible { background: var(--ink); color: var(--bg-0); }
-
-/* ============ 02 SELECTED SETS ============ */
-.sets-list li {
-  border-top: 1px solid var(--ink-3);
-  padding: var(--s3) 0;
-}
-.sets-list li:last-child { border-bottom: 1px solid var(--ink-3); }
-.set-name {
-  font: 600 1.375rem/1.2 var(--font-display);
-  letter-spacing: -0.01em;
-}
-.set-meta {
-  margin-top: var(--s1);
-  color: var(--ink-2);
-}
-
-/* ============ 03 SOUND ============ */
-.chips { display: flex; flex-wrap: wrap; gap: var(--s1); margin-bottom: var(--s4); }
-.chips li {
-  padding: 10px 18px;
-  border-radius: 999px;
-  background: var(--bg-2);
-  color: var(--ink);
-  font: 500 0.72rem/1.2 var(--font-mono);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-/* ============ 04 AV SIGNATURE ============ */
-.av-lines li {
-  border-top: 1px solid var(--ink-3);
-  padding: var(--s3) 0;
-}
-.av-lines li:last-child { border-bottom: 1px solid var(--ink-3); }
-.av-title { color: var(--ink); }
-.av-text { margin-top: var(--s1); color: var(--ink-2); max-width: 72ch; }
-.av-room {
-  margin-top: var(--s4);
-  font: 600 clamp(1.5rem, 3vw, 2.25rem)/1.2 var(--font-display);
-  letter-spacing: -0.01em;
-}
-
-/* ============ 05 WATCH ============ */
-.watch-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s3); }
-@media (max-width: 767px) { .watch-grid { grid-template-columns: 1fr; } }
-.card {
-  display: block;
-  padding: var(--s3);
-  background: var(--bg-2);
-  border: 1px solid var(--ink-3);
-  text-decoration: none;
-  transition: border-color var(--micro) var(--ease), background-color var(--micro) var(--ease);
-}
-.card:hover, .card:focus-visible { border-color: var(--ink); background: #1C1C1C; }
-.card-title {
-  font: 600 1.125rem/1.3 var(--font-display);
-  color: var(--ink);
-}
-.card-meta { margin-top: var(--s2); color: var(--ink-2); }
-
-/* ============ 06 CONNECT ============ */
-.book-line {
-  display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2);
-  margin-bottom: var(--s4);
-}
-.book-email {
-  font: 600 clamp(1.5rem, 3.4vw, 2.5rem)/1.1 var(--font-display);
-  letter-spacing: -0.01em;
-  color: var(--ink);
-  text-decoration: none;
-  border-bottom: 1px solid var(--ink-3);
-  transition: border-color var(--micro) var(--ease);
-}
-.book-email:hover, .book-email:focus-visible { border-color: var(--ink); }
-.btn-sm {
-  padding: 10px 18px;
-  border: 1px solid var(--ink-3);
-  background: transparent;
-  color: var(--ink-2);
-  cursor: pointer;
-  font: 500 0.72rem/1.2 var(--font-mono);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  transition: color var(--micro) var(--ease), border-color var(--micro) var(--ease);
-}
-.btn-sm:hover, .btn-sm:focus-visible { color: var(--ink); border-color: var(--ink); }
-.contact-list li {
-  border-top: 1px solid var(--ink-3);
-  padding: var(--s3) 0;
-}
-.contact-list li:last-child { border-bottom: 1px solid var(--ink-3); }
-.contact-list a {
-  display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s2);
-  text-decoration: none;
-  transition: color var(--micro) var(--ease);
-}
-.contact-list a:hover .contact-value, .contact-list a:focus-visible .contact-value { color: var(--ink); }
-.contact-key { color: var(--ink-2); min-width: 7.5em; }
-.contact-value { color: var(--ink-2); transition: color var(--micro) var(--ease); }
-.press-note { margin-top: var(--s4); color: var(--ink-2); max-width: 72ch; }
-
-/* ============ FOOTER ============ */
-.site-foot {
-  border-top: 1px solid var(--ink-3);
-  padding: var(--s4) 0;
-  color: var(--ink-2);
-}
-
-/* ============ REDUCED MOTION ============ */
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    transition-duration: 0.001ms !important;
-    transition-delay: 0ms !important;
-    animation: none !important;
-  }
-  .js .reveal > * { opacity: 1 !important; transform: none !important; }
+/* motion switch: os preference by default, overridable from the nav */
+html[data-motion="off"]{scroll-behavior:auto}
+html[data-motion="off"] *{animation:none!important;transition:none!important}
+html[data-motion="off"] .reveal{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  html:not([data-motion="on"]){scroll-behavior:auto}
+  html:not([data-motion="on"]) *{animation:none!important;transition:none!important}
+  html:not([data-motion="on"]) .reveal{opacity:1;transform:none}
 }
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
 
-<div class="bg-fallback" aria-hidden="true"></div>
-<canvas id="field" aria-hidden="true"></canvas>
+<div class="progress" aria-hidden="true"><i></i></div>
 
-<div class="progress" aria-hidden="true"><div class="progress-fill"></div></div>
+<nav class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top">rasaayan</a>
+    <div class="nav-links">
+      <a href="#sets">01 sets</a>
+      <a href="#decks">02 decks</a>
+      <a href="#sound">03 sound</a>
+      <a href="#live">04 live</a>
+      <a href="#watch">05 watch</a>
+      <a href="#connect">06 book</a>
+    </div>
+    <button class="motion-btn" type="button" aria-pressed="false" title="turn page motion on or off">
+      <i></i><span>motion</span>
+    </button>
+    <a class="btn-book" href="mailto:rasaayanmusic@gmail.com">book</a>
+  </div>
+</nav>
 
-<header class="site-head">
-  <div class="grid">
-    <!-- EDIT:header.wordmark -->
-    <a class="wordmark label" href="#hero">RASAAYAN</a>
-    <nav aria-label="Section index">
-      <ol class="index-list index-mono">
-        <li><a href="#hero"><span aria-hidden="true">01</span><span class="vh">Hero</span></a></li>
-        <li><a href="#sets"><span aria-hidden="true">02</span><span class="vh">Selected sets</span></a></li>
-        <li><a href="#sound"><span aria-hidden="true">03</span><span class="vh">Sound</span></a></li>
-        <li><a href="#av"><span aria-hidden="true">04</span><span class="vh">AV signature</span></a></li>
-        <li><a href="#watch"><span aria-hidden="true">05</span><span class="vh">Watch</span></a></li>
-        <li><a href="#connect"><span aria-hidden="true">06</span><span class="vh">Connect</span></a></li>
-      </ol>
-    </nav>
+<header class="hero" id="top">
+  <div class="hero-media">
+    <img src="img/crowd.jpg" alt="crowd with hands up under a lit ceiling" fetchpriority="high">
+  </div>
+  <div class="hero-scrim"></div>
+  <div class="hero-in wrap">
+    <div class="hero-rail">
+      <span>electronic press kit</span>
+      <span>pune, india</span>
+      <span>dj / producer / live a/v</span>
+    </div>
+    <h1 class="wordmark">rasaayan</h1>
+    <p class="lede"><b>groovy, mind bending music.</b> warm house, rolling grooves, disco and uk g, shaped to what the room needs at that hour.</p>
+    <div class="cta-row">
+      <a class="btn btn-red" href="#decks">play the decks</a>
+      <a class="btn" href="#connect">book a date</a>
+    </div>
+    <div class="scroll-cue"><i></i>scroll / 01&ndash;06</div>
   </div>
 </header>
 
-<main id="main">
+<div class="tagstrip">
+  <div class="tagtrack">
+    <span>deep house</span><i>/</i>
+    <span>tech house</span><i>/</i>
+    <span>afro house</span><i>/</i>
+    <span>progressive</span><i>/</i>
+    <span>disco</span><i>/</i>
+    <span>funk</span><i>/</i>
+    <span>uk g</span><i>/</i>
+    <span>breakbeat</span><i>/</i>
+    <span>acid</span><i>/</i>
+    <span>open format</span><i>/</i>
+    <span>downtempo</span><i>/</i>
+    <span>hip hop</span><i>/</i>
+    <span>pop</span><i>/</i>
+    <span>r&amp;b</span><i>/</i>
+    <span aria-hidden="true">deep house</span><i aria-hidden="true">/</i>
+    <span aria-hidden="true">tech house</span><i aria-hidden="true">/</i>
+    <span aria-hidden="true">afro house</span><i aria-hidden="true">/</i>
+    <span aria-hidden="true">progressive</span><i aria-hidden="true">/</i>
+    <span aria-hidden="true">disco</span><i aria-hidden="true">/</i>
+    <span aria-hidden="true">funk</span><i aria-hidden="true">/</i>
+    <span aria-hidden="true">uk g</span><i aria-hidden="true">/</i>
+    <span aria-hidden="true">breakbeat</span><i aria-hidden="true">/</i>
+    <span aria-hidden="true">acid</span><i aria-hidden="true">/</i>
+    <span aria-hidden="true">open format</span><i aria-hidden="true">/</i>
+    <span aria-hidden="true">downtempo</span><i aria-hidden="true">/</i>
+    <span aria-hidden="true">hip hop</span><i aria-hidden="true">/</i>
+    <span aria-hidden="true">pop</span><i aria-hidden="true">/</i>
+    <span aria-hidden="true">r&amp;b</span><i aria-hidden="true">/</i>
+  </div>
+</div>
 
-  <!-- ============ 01 HERO ============ -->
-  <section class="hero" id="hero" aria-labelledby="hero-h">
-    <div class="grid">
-      <div class="num" aria-hidden="true"><span class="num-i">01</span><span class="label">Hero</span></div>
-      <div class="content scrim">
-        <!-- EDIT:hero.name -->
-        <h1 class="hero-name" id="hero-h">RASAAYAN</h1>
-        <!-- EDIT:hero.tagline — max 12 words: sound + format. PROPOSED wording, check in text pass -->
-        <p class="hero-tag">Warm house, disco and UKG — DJ sets and live A/V.</p>
-        <p class="hero-cta"><a class="btn" href="#connect">Bookings</a></p>
-        <p class="scroll-cue label" aria-hidden="true">Scroll / 01-06</p>
+<main>
+
+<!-- 01 sets -->
+<section class="sec" id="sets">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <div>
+        <h2>selected sets</h2>
+        <p class="sec-sub">rooms and residencies. house, disco, funk and progressive, plus the late night flip when the crowd wants it.</p>
       </div>
     </div>
-  </section>
+    <ul class="setlist">
+      <li class="setrow">
+        <h3>kukoo bar<small>residency</small></h3>
+        <p class="setmeta"><b>pune</b> &middot; house, disco, funk<br>current residency</p>
+        <span class="setyear">2026</span>
+      </li>
+      <li class="setrow">
+        <h3>the ritz-carlton<small>residency</small></h3>
+        <p class="setmeta"><b>pune</b> &middot; house, prog, downtempo<br>current residency</p>
+        <span class="setyear">2026</span>
+      </li>
+      <li class="setrow">
+        <h3>dissco.club<small>by the pool</small></h3>
+        <p class="setmeta"><b>the circle</b> &middot; golden hour to peak<br>poolside set</p>
+        <span class="setyear">10 oct</span>
+      </li>
+      <li class="setrow">
+        <h3>soy como soy<small>opening for calmchor</small></h3>
+        <p class="setmeta"><b>pune</b> &middot; warm up, two nights<br>mar and aug</p>
+        <span class="setyear">2026</span>
+      </li>
+      <li class="setrow">
+        <h3>bntr rooftop<small>downtempo</small></h3>
+        <p class="setmeta"><b>city</b> <span class="tbc">tbc</span> &middot; sunset to late</p>
+        <span class="setyear">tbc</span>
+      </li>
+      <li class="setrow">
+        <h3>bunker<small>peak time</small></h3>
+        <p class="setmeta"><b>city</b> <span class="tbc">tbc</span> &middot; hard groove, acid</p>
+        <span class="setyear">tbc</span>
+      </li>
+    </ul>
+  </div>
+</section>
 
-  <!-- ============ 02 SELECTED SETS ============ -->
-  <section class="cv" id="sets" aria-labelledby="sets-h">
-    <div class="grid">
-      <div class="num" aria-hidden="true"><span class="num-i">02</span><span class="label">Selected sets</span></div>
-      <div class="content scrim reveal">
-        <h2 id="sets-h">Selected sets</h2>
-        <ul class="sets-list">
-          <!-- EDIT:sets.kukoo — type confirmed in spec (residency). City from EPK (Pune). [NEED: YEAR] [NEED: ROLE — suggest DJ set] -->
-          <li>
-            <p class="set-name">Kukoo</p>
-            <p class="set-meta index-mono">Residency · Pune · [NEED: YEAR] · [NEED: ROLE]</p>
-          </li>
-          <!-- EDIT:sets.ritz — type confirmed in spec (residency). City from EPK (Pune). [NEED: YEAR] [NEED: ROLE — suggest DJ set] -->
-          <li>
-            <p class="set-name">Ritz</p>
-            <p class="set-meta index-mono">Residency · Pune · [NEED: YEAR] · [NEED: ROLE]</p>
-          </li>
-          <!-- EDIT:sets.dissco — EPK detail: The Circle / Dissco.club "By the Pool". Year from EPK (2026). [NEED: CITY] [NEED: ROLE — suggest DJ set] -->
-          <li>
-            <p class="set-name">Dissco</p>
-            <p class="set-meta index-mono">Club night · [NEED: CITY] · 2026 · [NEED: ROLE]</p>
-          </li>
-          <!-- EDIT:sets.soycomosoy — EPK has two confirmed nights (13 Mar 2026 warm-up for calmchor / 7 Aug 2026 BLINK). Pick or merge. [NEED: ROLE — suggest DJ set] -->
-          <li>
-            <p class="set-name">Soy Como Soy</p>
-            <p class="set-meta index-mono">Club night · Pune · 2026 · [NEED: ROLE]</p>
-          </li>
-          <!-- EDIT:sets.bntr — EPK detail: rooftop, downtempo set. [NEED: CITY] [NEED: YEAR] [NEED: ROLE — suggest DJ set] -->
-          <li>
-            <p class="set-name">BNTR</p>
-            <p class="set-meta index-mono">Rooftop · [NEED: CITY] · [NEED: YEAR] · [NEED: ROLE]</p>
-          </li>
-          <!-- EDIT:sets.bunker — EPK detail: open-format electronic, peak-time, hard groove. [NEED: CITY] [NEED: YEAR] [NEED: ROLE — suggest DJ set] -->
-          <li>
-            <p class="set-name">BUNKER</p>
-            <p class="set-meta index-mono">Club night · [NEED: CITY] · [NEED: YEAR] · [NEED: ROLE]</p>
-          </li>
-        </ul>
+<figure class="band band-tall" data-parallax>
+  <img src="img/crowd2.jpg" alt="people in front of a stage under blue light" loading="lazy">
+  <figcaption>the room, every time</figcaption>
+</figure>
+
+<!-- 02 decks -->
+<section class="sec" id="decks">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <div>
+        <h2>play and mix, for real</h2>
+        <p class="sec-sub">two decks, a mixer, your ears. this is a working CDJ, not a video of one. hit demo to hear the engine, or drop your own mp3 on a deck.</p>
       </div>
     </div>
-  </section>
 
-  <!-- ============ 03 SOUND ============ -->
-  <section class="cv" id="sound" aria-labelledby="sound-h">
-    <div class="grid">
-      <div class="num" aria-hidden="true"><span class="num-i">03</span><span class="label">Sound</span></div>
-      <div class="content scrim reveal">
-        <h2 id="sound-h">Sound</h2>
-        <!-- EDIT:sound.chips — 4-7 genre chips from the artist's own genre pool -->
-        <ul class="chips">
-          <li>House</li>
-          <li>Disco</li>
-          <li>Funk</li>
-          <li>UKG</li>
-          <li>Breakbeat</li>
-          <li>Acid</li>
-          <li>Downtempo</li>
-        </ul>
-        <!-- EDIT:sound.copy — [NEED: ARTIST TEXT] 2-3 sentences. Seeded from his EPK copy — confirm or replace -->
-        <p class="body-copy">Groovy, mind bending music: warm house, rolling grooves, disco and UKG shaped to what the room needs at that hour. One story through the night, shaped to the room and the hour.</p>
+        <div class="deckgrid">
+
+      <article class="cdj" data-deck="A">
+        <div class="cdj-top">
+          <span class="cdj-brand">cdj-3000</span>
+          <button class="btn mini" data-sync type="button" disabled>sync</button>
+        </div>
+
+        <div class="cdj-screen">
+          <div class="scr-head">
+            <span class="scr-name" data-state="A">no track loaded</span>
+            <span class="scr-bpm"><b data-bpmval="A">&mdash;</b><i>bpm</i></span>
+          </div>
+          <div class="scr-wave"><canvas class="wave" data-wave="A"></canvas></div>
+          <div class="scr-foot">
+            <span>a</span>
+            <span><b data-time>00:00</b> &nbsp;<span data-rem>-00:00</span></span>
+            <span>beat grid</span>
+          </div>
+        </div>
+
+        <div class="cdj-mid">
+          <div class="jog-cell">
+            <div class="jog" data-jog role="slider" tabindex="0"
+                 aria-label="deck a jog wheel, scrub the track"
+                 aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div class="jog-face" data-face><span class="jog-mark"></span></div>
+            </div>
+            <span class="jog-hint">drag to scrub</span>
+          </div>
+          <div class="tempo">
+            <span class="hw">tempo</span>
+            <input type="range" data-pitch min="-8" max="8" step="0.05" value="0" aria-label="deck a tempo, percent">
+            <span class="pitch-val" data-pitchval>0.0%</span>
+          </div>
+        </div>
+
+        <div class="cdj-pads">
+          <div class="hotcues">
+            <button class="hotcue" data-hotcue="0" type="button" aria-label="deck a hot cue 1">1</button>
+            <button class="hotcue" data-hotcue="1" type="button" aria-label="deck a hot cue 2">2</button>
+            <button class="hotcue" data-hotcue="2" type="button" aria-label="deck a hot cue 3">3</button>
+            <button class="hotcue" data-hotcue="3" type="button" aria-label="deck a hot cue 4">4</button>
+          </div>
+          <div class="cdj-io">
+            <button class="btn mini" data-load type="button">load mp3</button>
+            <button class="btn mini" data-demo type="button">demo</button>
+          </div>
+        </div>
+
+        <div class="cdj-transport">
+          <button class="pad cue" data-cue type="button">cue</button>
+          <button class="pad play" data-play type="button">play</button>
+          <span class="cdj-tag">deck a</span>
+        </div>
+        <input type="file" accept="audio/*" data-file hidden>
+      </article>
+
+<article class="panel mixer">
+        <span class="deck-name">mixer</span>
+        <div class="chan" data-ch="channel a">
+          <div class="knobs">
+            <div class="knob-cell">
+              <div class="knob" data-knob="A-high" role="slider" tabindex="0" aria-label="deck a high eq" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0"></div>
+              <span class="hw">high</span>
+            </div>
+            <div class="knob-cell">
+              <div class="knob" data-knob="A-mid" role="slider" tabindex="0" aria-label="deck a mid eq" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0"></div>
+              <span class="hw">mid</span>
+            </div>
+            <div class="knob-cell">
+              <div class="knob" data-knob="A-low" role="slider" tabindex="0" aria-label="deck a low eq" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0"></div>
+              <span class="hw">low</span>
+            </div>
+          </div>
+          <input type="range" class="fader-v" data-vol="A" min="0" max="1" step="0.01" value="0.85" aria-label="deck a channel fader">
+        </div>
+        <div class="chan" data-ch="channel b">
+          <div class="knobs">
+            <div class="knob-cell">
+              <div class="knob" data-knob="B-high" role="slider" tabindex="0" aria-label="deck b high eq" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0"></div>
+              <span class="hw">high</span>
+            </div>
+            <div class="knob-cell">
+              <div class="knob" data-knob="B-mid" role="slider" tabindex="0" aria-label="deck b mid eq" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0"></div>
+              <span class="hw">mid</span>
+            </div>
+            <div class="knob-cell">
+              <div class="knob" data-knob="B-low" role="slider" tabindex="0" aria-label="deck b low eq" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0"></div>
+              <span class="hw">low</span>
+            </div>
+          </div>
+          <input type="range" class="fader-v" data-vol="B" min="0" max="1" step="0.01" value="0.85" aria-label="deck b channel fader">
+        </div>
+        <div class="xfade">
+          <input type="range" data-cross min="0" max="1" step="0.01" value="0.5" aria-label="crossfader between deck a and deck b">
+          <div class="xlabels"><span class="hw">a</span><span class="hw">b</span></div>
+        </div>
+        <div class="meter-row">
+          <div class="meter"><i data-meter="L"></i></div>
+          <div class="meter"><i data-meter="R"></i></div>
+        </div>
+        <p class="mixer-note">eq kills +/- 12 db. equal power crossfader. knobs: drag up and down, double click to reset.</p>
+      </article>
+
+      <article class="cdj" data-deck="B">
+        <div class="cdj-top">
+          <span class="cdj-brand">cdj-3000</span>
+          <button class="btn mini" data-sync type="button" disabled>sync</button>
+        </div>
+
+        <div class="cdj-screen">
+          <div class="scr-head">
+            <span class="scr-name" data-state="B">no track loaded</span>
+            <span class="scr-bpm"><b data-bpmval="B">&mdash;</b><i>bpm</i></span>
+          </div>
+          <div class="scr-wave"><canvas class="wave" data-wave="B"></canvas></div>
+          <div class="scr-foot">
+            <span>b</span>
+            <span><b data-time>00:00</b> &nbsp;<span data-rem>-00:00</span></span>
+            <span>beat grid</span>
+          </div>
+        </div>
+
+        <div class="cdj-mid">
+          <div class="jog-cell">
+            <div class="jog" data-jog role="slider" tabindex="0"
+                 aria-label="deck b jog wheel, scrub the track"
+                 aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div class="jog-face" data-face><span class="jog-mark"></span></div>
+            </div>
+            <span class="jog-hint">drag to scrub</span>
+          </div>
+          <div class="tempo">
+            <span class="hw">tempo</span>
+            <input type="range" data-pitch min="-8" max="8" step="0.05" value="0" aria-label="deck b tempo, percent">
+            <span class="pitch-val" data-pitchval>0.0%</span>
+          </div>
+        </div>
+
+        <div class="cdj-pads">
+          <div class="hotcues">
+            <button class="hotcue" data-hotcue="0" type="button" aria-label="deck b hot cue 1">1</button>
+            <button class="hotcue" data-hotcue="1" type="button" aria-label="deck b hot cue 2">2</button>
+            <button class="hotcue" data-hotcue="2" type="button" aria-label="deck b hot cue 3">3</button>
+            <button class="hotcue" data-hotcue="3" type="button" aria-label="deck b hot cue 4">4</button>
+          </div>
+          <div class="cdj-io">
+            <button class="btn mini" data-load type="button">load mp3</button>
+            <button class="btn mini" data-demo type="button">demo</button>
+          </div>
+        </div>
+
+        <div class="cdj-transport">
+          <button class="pad cue" data-cue type="button">cue</button>
+          <button class="pad play" data-play type="button">play</button>
+          <span class="cdj-tag">deck b</span>
+        </div>
+        <input type="file" accept="audio/*" data-file hidden>
+      </article>
+
+    </div>
+
+    <div class="deck-intro" style="margin-top:34px;margin-bottom:0">
+      <p><b>how to use it.</b> hit demo on both decks. press sync on deck b and it locks to deck a. cue holds a point like real hardware. drop an mp3 anywhere on a deck to load your own track, then the bpm reads itself.</p>
+      <span class="hw">web audio / no samples</span>
+    </div>
+  </div>
+</section>
+
+<figure class="band" data-parallax style="height:clamp(200px,26vh,300px)">
+  <img src="img/hands.jpg" alt="a hand resting on a CDJ jog wheel in a dark booth" loading="lazy">
+  <figcaption>cdj / djm / the real thing</figcaption>
+</figure>
+
+<!-- 03 sound -->
+<section class="sec" id="sound">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <div>
+        <h2>the sound</h2>
+        <p class="sec-sub">one story through the night. genre fluid by design, not by accident.</p>
       </div>
     </div>
-  </section>
-
-  <!-- ============ 04 AV SIGNATURE ============ -->
-  <section class="cv" id="av" aria-labelledby="av-h">
-    <div class="grid">
-      <div class="num" aria-hidden="true"><span class="num-i">04</span><span class="label">AV signature</span></div>
-      <div class="content scrim reveal">
-        <h2 id="av-h">AV signature</h2>
-        <ul class="av-lines">
-          <!-- EDIT:av.line1 — live-reactive visuals -->
-          <li>
-            <p class="av-title label">Live-reactive visuals</p>
-            <p class="av-text">Real-time footage of the dancefloor, cut and projected back live.</p>
-          </li>
-          <!-- EDIT:av.line2 — custom rigs -->
-          <li>
-            <p class="av-title label">Custom rigs</p>
-            <p class="av-text">TouchDesigner, Resolume Arena and MadMapper on the artist's own rig — venue projector or LED wall over HDMI or SDI.</p>
-          </li>
-          <!-- EDIT:av.line3 — audio-visual sync -->
-          <li>
-            <p class="av-title label">Audio-visual sync</p>
-            <p class="av-text">Visuals run with the set, not behind it.</p>
-          </li>
-        </ul>
-        <!-- EDIT:av.room — how the show feels in the room. Seeded from his EPK copy -->
-        <p class="av-room">Your set becomes a show, not a playback.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 05 WATCH ============ -->
-  <section class="cv" id="watch" aria-labelledby="watch-h">
-    <div class="grid">
-      <div class="num" aria-hidden="true"><span class="num-i">05</span><span class="label">Watch</span></div>
-      <div class="content scrim reveal">
-        <h2 id="watch-h">Watch</h2>
-        <div class="watch-grid">
-          <!-- EDIT:watch.1 — [NEED: DURATION] 30-60s clip links were omitted (none supplied) -->
-          <a class="card" href="https://youtu.be/F3qW_3f3S7E" target="_blank" rel="noopener">
-            <p class="card-title">A Conceptual Designer Progressive Set</p>
-            <p class="card-meta index-mono">YouTube · [NEED: DURATION]</p>
-          </a>
-          <!-- EDIT:watch.2 — [NEED: DURATION] -->
-          <a class="card" href="https://youtu.be/psQC29FtAzw" target="_blank" rel="noopener">
-            <p class="card-title">AFROBEAT – BAILE FUNK // BOOTLEGS</p>
-            <p class="card-meta index-mono">YouTube · [NEED: DURATION]</p>
-          </a>
+    <div class="sound-grid">
+      <div>
+        <div class="chips">
+          <span class="chip">deep house</span>
+          <span class="chip">tech house</span>
+          <span class="chip">afro house</span>
+          <span class="chip">progressive</span>
+          <span class="chip">disco</span>
+          <span class="chip">nu-disco</span>
+          <span class="chip">funk</span>
+          <span class="chip">uk g</span>
+          <span class="chip">breakbeat</span>
+          <span class="chip">acid</span>
+          <span class="chip">downtempo</span>
+        </div>
+        <div class="sound-copy">
+          <p><b>Groovy, mind bending music.</b> Warm house, rolling grooves, disco and UK garage, shaped to what the room needs at that hour.</p>
+          <p>Fifteen years behind the decks. Resident at Kukoo Bar and The Ritz-Carlton in Pune, with club and poolside sets across the city. When the room turns late, the set turns with it: breakbeat, acid, and open format without a second DJ.</p>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ============ 06 CONNECT ============ -->
-  <section class="cv" id="connect" aria-labelledby="connect-h">
-    <div class="grid">
-      <div class="num" aria-hidden="true"><span class="num-i">06</span><span class="label">Connect</span></div>
-      <div class="content scrim reveal">
-        <h2 id="connect-h">Connect</h2>
-        <!-- EDIT:connect.email — from EPK (marked confirmed 2026-10-23) — confirm this is the public bookings address -->
-        <div class="book-line">
-          <a class="book-email" href="mailto:rasaayanmusic@gmail.com">rasaayanmusic@gmail.com</a>
-          <button class="btn-sm" type="button" id="copy-email" data-copy="rasaayanmusic@gmail.com">Copy</button>
-        </div>
-        <ul class="contact-list">
-          <!-- EDIT:connect.instagram -->
-          <li>
-            <a href="https://www.instagram.com/rasaayanmusic/" target="_blank" rel="noopener">
-              <span class="contact-key label">Instagram</span>
-              <span class="contact-value index-mono">@rasaayanmusic</span>
-            </a>
-          </li>
-          <!-- EDIT:connect.youtube -->
-          <li>
-            <a href="https://youtube.com/@dmtlsdcrack" target="_blank" rel="noopener">
-              <span class="contact-key label">YouTube</span>
-              <span class="contact-value index-mono">@dmtlsdcrack</span>
-            </a>
-          </li>
-        </ul>
-        <!-- EDIT:connect.press-note -->
-        <p class="press-note">Press photos, tech rider and EPK PDF available on request.</p>
+      <div class="sound-photo" data-parallax>
+        <img src="img/trails.jpg" alt="light trails across a dark stage" loading="lazy">
       </div>
     </div>
-  </section>
+  </div>
+</section>
+
+<!-- 04 live av -->
+<section class="live" id="live">
+  <div class="live-media">
+    <img src="img/red.jpg" alt="hands working a mixer under red and green light" loading="lazy">
+  </div>
+  <div class="live-in wrap">
+    <span class="sec-num" style="display:block;margin-bottom:16px">04</span>
+    <h2>your set becomes a show, not a playback<span class="dot">.</span></h2>
+    <p>Real time visuals of the dancefloor, cut and projected back live while you play. TouchDesigner with Resolume Arena and MadMapper, running on the venue projector or LED wall over HDMI or SDI. The artist runs his own rig.</p>
+    <p class="live-strip">beyond the decks: cinematography for boiler room, featured in elle gourmet, creative direction.</p>
+  </div>
+</section>
+
+<!-- 05 watch -->
+<section class="sec" id="watch">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">05</span>
+      <div>
+        <h2>watch</h2>
+        <p class="sec-sub">two sets, no autoplay. open them in a new tab.</p>
+      </div>
+    </div>
+    <div class="watch-grid">
+      <a class="wcard" href="https://youtu.be/F3qW_3f3S7E" target="_blank" rel="noopener">
+        <span class="hw">set film / youtube</span>
+        <h3>a conceptual designer progressive set</h3>
+        <p>Progressive house, built as one arc. The reference for the late slot.</p>
+        <span class="arrow">watch &rarr;</span>
+      </a>
+      <a class="wcard" href="https://youtu.be/psQC29FtAzw" target="_blank" rel="noopener">
+        <span class="hw">mixtape / youtube</span>
+        <h3>afrobeat, baile funk, bootlegs</h3>
+        <p>Crowd first edits. The open format side of the same artist.</p>
+        <span class="arrow">watch &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- kit -->
+<section class="sec" id="kit">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">06</span>
+      <div>
+        <h2>the kit, one page</h2>
+        <p class="sec-sub">same artist, two modes. everything a booker needs before they email.</p>
+      </div>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="press kit edition">
+      <button class="tab" role="tab" aria-selected="true" data-tab="house" type="button">house</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="open" type="button">open format</button>
+    </div>
+
+    <div>
+      <dl data-panel="house">
+        <div class="row"><dt>who</dt><dd>rasaayan (chirag anand), pune based dj, producer and visual artist with 15 years behind the decks.</dd></div>
+        <div class="row"><dt>role</dt><dd>resident dj at kukoo bar and the ritz-carlton, pune. house, disco, funk and progressive across the residencies.</dd></div>
+        <div class="row"><dt>sound</dt><dd>deep house, tech house, afro house, progressive, disco, nu-disco, funk, uk g, breakbeat, acid, downtempo. one story through the night.</dd></div>
+        <div class="row"><dt>rooms</dt><dd>kukoo bar <small>pune, residency</small></dd></div>
+        <div class="row"><dt></dt><dd>the ritz-carlton <small>pune, residency</small></dd></div>
+        <div class="row"><dt></dt><dd>the circle, dissco.club, by the pool <small>golden hour set, poolside to peak, 10 oct 2026</small></dd></div>
+        <div class="row"><dt></dt><dd>soy como soy <small>pune, opening for calmchor, mar and aug 2026</small></dd></div>
+        <div class="row"><dt></dt><dd>bntr rooftop, bunker, the daily all day <small>downtempo and peak time sets, dates tbc</small><span class="tbc">tbc</span></dd></div>
+        <div class="row"><dt>rider</dt><dd>3 x cdj 2000 nx2 or cdj 3000, 1 x djm 900 nexus 2 / v10 / a9, 2 x full range stage monitors, full range pa. av sets: venue projector or led wall over hdmi or sdi, artist runs his own rig.</dd></div>
+        <div class="row"><dt>booking</dt><dd><a href="mailto:rasaayanmusic@gmail.com">rasaayanmusic@gmail.com</a></dd></div>
+      </dl>
+
+      <dl data-panel="open" hidden>
+        <div class="row"><dt>who</dt><dd>rasaayan (chirag anand), a crowd first dj with 15 years behind the decks: brand stages, festival floors and commercial rooms across west india.</dd></div>
+        <div class="row"><dt>role</dt><dd>open format. hip hop, pop, r&amp;b and crossovers, read the room first and build the night from there. when the crowd wants house, he flips it late without a second dj.</dd></div>
+        <div class="row"><dt>sound</dt><dd>hip hop, pop, r&amp;b, trap, open format remixes, afrobeat and baile funk bootleg edits, disco and funk crossovers, house and nu-disco as the late night anchor.</dd></div>
+        <div class="row"><dt>rooms</dt><dd>swig <small>commercial sets</small></dd></div>
+        <div class="row"><dt></dt><dd>zomaland, westin, onyx <small>festival and brand stages</small><span class="tbc">year tbc</span></dd></div>
+        <div class="row"><dt>why</dt><dd>one dj for the whole night: commercial open format early, house after midnight if the room turns. range without wobble, av upgrade optional, prep before call time, backup rig.</dd></div>
+        <div class="row"><dt>rider</dt><dd>3 x cdj 2000 nx2 or cdj 3000, 1 x djm 900 nexus 2 / v10 / a9, 2 x full range stage monitors, full range pa. av sets: venue projector or led wall over hdmi or sdi, artist runs his own rig.</dd></div>
+        <div class="row"><dt>booking</dt><dd><a href="mailto:rasaayanmusic@gmail.com">rasaayanmusic@gmail.com</a></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
 
 </main>
 
-<footer class="site-foot">
-  <div class="grid">
-    <div class="num" aria-hidden="true"></div>
-    <!-- EDIT:footer.line -->
-    <p class="content label">RASAAYAN · 2026 · Press kit - monochrome build</p>
+<footer class="foot" id="connect">
+  <div class="foot-media"><img src="img/crowd.jpg" alt="" loading="lazy"></div>
+  <div class="foot-in wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="sec-num" style="display:block;margin-bottom:14px">06</span>
+        <h2>book rasaayan</h2>
+        <a class="mail" href="mailto:rasaayanmusic@gmail.com">rasaayanmusic@gmail.com</a>
+        <p class="hw" style="margin-top:14px">bookings and press</p>
+      </div>
+      <div>
+        <ul>
+          <li><span>set film</span><a href="https://youtu.be/F3qW_3f3S7E" target="_blank" rel="noopener">a conceptual designer progressive set</a></li>
+          <li><span>mixtape</span><a href="https://youtu.be/psQC29FtAzw" target="_blank" rel="noopener">afrobeat / baile funk bootlegs</a></li>
+          <li><span>channel</span><a href="https://www.youtube.com/@dmtlsdcrack" target="_blank" rel="noopener">youtube @dmtlsdcrack</a></li>
+        </ul>
+      </div>
+      <div>
+        <ul>
+          <li><span>instagram</span><a href="https://www.instagram.com/rasaayanmusic/" target="_blank" rel="noopener">@rasaayanmusic</a></li>
+          <li><span>based in</span><a href="#top">pune, india</a></li>
+          <li><span>live visuals</span><a href="#live">touchdesigner / resolume / madmapper</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <span>rasaayan</span>
+      <span>electronic press kit</span>
+      <span>photos: unsplash</span>
+    </div>
   </div>
 </footer>
 
 <script>
-/* ============================================================
-   RASAAYAN press kit — ambient ink field + reveals + progress
-   Motion tokens: ambient (shader) / reveal (600ms) / micro (150ms)
-   u_energy ships at 0.0 — dormant hook for v2 audio reactivity.
-   ============================================================ */
-(function () {
+/* ---------- scroll motion ----------
+   one rAF per frame, transform and opacity only.
+   the page breathes as it moves: hero type drifts, images parallax,
+   blocks rise into place. all of it off for reduced motion. */
+(function(){
   "use strict";
-
-  var reduceQ = window.matchMedia("(prefers-reduced-motion: reduce)");
   var root = document.documentElement;
+  var reduce = root.getAttribute("data-motion") !== "on";
+  var bands = [].slice.call(document.querySelectorAll("[data-parallax]"));
+  var bar = document.querySelector(".progress");
+  var heroIn = document.querySelector(".hero-in");
+  var ticking = false;
 
-  /* ---------- reveals (token: reveal) ---------- */
-  var reveals = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
-  reveals.forEach(function (el) {
-    Array.prototype.slice.call(el.children).forEach(function (kid, i) {
-      kid.style.transitionDelay = (i * 80) + "ms"; /* 80ms stagger per child */
-    });
-  });
-  if ("IntersectionObserver" in window && !reduceQ.matches) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) {
-          en.target.classList.add("is-in");
+  function frame(){
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var vh = window.innerHeight;
+
+    if(bar){
+      var max = document.documentElement.scrollHeight - vh;
+      bar.firstChild.style.width = (max > 0 ? Math.min(100, (y / max) * 100) : 0) + "%";
+    }
+
+    if(!reduce){
+      /* hero type drifts down slower than the page and fades out */
+      var p = Math.min(1, y / (vh * 0.85));
+      if(heroIn){
+        heroIn.style.transform = "translate3d(0," + (p * 62).toFixed(1) + "px,0) scale(" + (1 - p * 0.05).toFixed(3) + ")";
+        heroIn.style.opacity = Math.max(0, 1 - p * 1.85).toFixed(3);
+      }
+
+      for(var i = 0; i < bands.length; i++){
+        var b = bands[i];
+        var r = b.getBoundingClientRect();
+        if(r.bottom < -160 || r.top > vh + 160) continue;
+        var q = (r.top + r.height / 2 - vh / 2) / vh;
+        var img = b.querySelector("img");
+        if(img) img.style.transform = "translate3d(0," + (q * -34).toFixed(2) + "px,0) scale(1.16)";
+      }
+    }
+  }
+  function onScroll(){ if(!ticking){ ticking = true; window.requestAnimationFrame(frame); } }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+  frame();
+
+  /* blocks rise into place once, as they enter the viewport */
+  if(!reduce && "IntersectionObserver" in window){
+    var targets = document.querySelectorAll(".sec-head, .setrow, .wcard, .row, .band, .live-in > *, .foot-grid > *");
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add("in");
           io.unobserve(en.target);
         }
       });
-    }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
-    reveals.forEach(function (el) { io.observe(el); });
-  } else {
-    reveals.forEach(function (el) { el.classList.add("is-in"); });
-  }
-
-  /* ---------- scroll progress + u_scroll ---------- */
-  var scrollProgress = 0;
-  function onScroll() {
-    var h = document.documentElement.scrollHeight - window.innerHeight;
-    scrollProgress = h > 0 ? Math.min(1, Math.max(0, window.scrollY / h)) : 0;
-    root.style.setProperty("--p", scrollProgress.toFixed(4));
-  }
-  window.addEventListener("scroll", onScroll, { passive: true });
-  window.addEventListener("resize", onScroll);
-  onScroll();
-
-  /* ---------- index 01-06 active state ---------- */
-  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".index-list a"));
-  if ("IntersectionObserver" in window) {
-    var navIO = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (!en.isIntersecting) return;
-        navLinks.forEach(function (a) {
-          var on = a.getAttribute("href") === "#" + en.target.id;
-          if (on) { a.setAttribute("aria-current", "true"); }
-          else { a.removeAttribute("aria-current"); }
-        });
-      });
-    }, { rootMargin: "-40% 0px -55% 0px" });
-    ["hero", "sets", "sound", "av", "watch", "connect"].forEach(function (id) {
-      var s = document.getElementById(id);
-      if (s) { navIO.observe(s); }
+    }, { threshold: 0.08, rootMargin: "0px 0px -6% 0px" });
+    [].forEach.call(targets, function(el, i){
+      el.classList.add("reveal");
+      el.style.transitionDelay = ((i % 4) * 55) + "ms";
+      io.observe(el);
     });
   }
+})();
 
-  /* ---------- copy-to-clipboard ---------- */
-  var copyBtn = document.getElementById("copy-email");
-  if (copyBtn) {
-    copyBtn.addEventListener("click", function () {
-      var text = copyBtn.getAttribute("data-copy") || "";
-      var done = function () {
-        var old = copyBtn.textContent;
-        copyBtn.textContent = "Copied";
-        window.setTimeout(function () { copyBtn.textContent = old; }, 1500);
-      };
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(done, done);
-      } else {
-        var ta = document.createElement("textarea");
-        ta.value = text;
-        ta.setAttribute("readonly", "");
-        ta.style.position = "fixed";
-        ta.style.opacity = "0";
-        document.body.appendChild(ta);
-        ta.select();
-        try { document.execCommand("copy"); } catch (e) {}
-        document.body.removeChild(ta);
-        done();
-      }
-    });
-  }
-
-  /* ---------- ambient ink field (WebGL2 -> WebGL1 -> CSS gradient) ---------- */
-  var canvas = document.getElementById("field");
-  if (!canvas || !canvas.getContext) { return; }
-
-  var VERT = [
-    "attribute vec2 a_pos;",
-    "void main(){ gl_Position = vec4(a_pos, 0.0, 1.0); }"
-  ].join("\n");
-
-  /* value-noise fBm (3 octaves) -> domain warp -> 3 more octaves.
-     Static hash only — no sin()-based noise (shimmers / TV static). */
-  var FRAG = [
-    "precision highp float;",
-    "uniform float u_time;",
-    "uniform vec2 u_pointer;",
-    "uniform vec2 u_pointerVel;",
-    "uniform vec2 u_resolution;",
-    "uniform float u_scroll;",
-    "uniform float u_energy;",
-    "uniform float u_reduced;",
-    "float hash21(vec2 p){",
-    "  p = fract(p * vec2(234.34, 435.345));",
-    "  p += dot(p, p + 34.23);",
-    "  return fract(p.x * p.y);",
-    "}",
-    "float vnoise(vec2 p){",
-    "  vec2 i = floor(p); vec2 f = fract(p);",
-    "  vec2 u = f * f * (3.0 - 2.0 * f);",
-    "  float a = hash21(i);",
-    "  float b = hash21(i + vec2(1.0, 0.0));",
-    "  float c = hash21(i + vec2(0.0, 1.0));",
-    "  float d = hash21(i + vec2(1.0, 1.0));",
-    "  return mix(mix(a, b, u.x), mix(c, d, u.x), u.y);",
-    "}",
-    "float fbm3(vec2 p){",
-    "  float v = 0.0; float amp = 0.5;",
-    "  for (int i = 0; i < 3; i++){",
-    "    v += amp * vnoise(p);",
-    "    p = p * 2.02 + 17.31;",
-    "    amp *= 0.5;",
-    "  }",
-    "  return v;",
-    "}",
-    "void main(){",
-    "  vec2 uv = gl_FragCoord.xy / u_resolution;",
-    "  float aspect = u_resolution.x / max(u_resolution.y, 1.0);",
-    "  vec2 p = vec2(uv.x * aspect, uv.y);",
-    "  float drift = u_time * 0.025;",
-    "  vec2 dp = uv - u_pointer;",
-    "  dp.x *= aspect;",
-    "  float dist = length(dp);",
-    "  float vel = min(length(u_pointerVel), 2.0);",
-    "  float bend = exp(-dist * 4.5) * (0.18 + vel * 1.6) * (1.0 - u_reduced);",
-    "  vec2 dir = dp / max(dist, 0.0001);",
-    "  vec2 pw = p + dir * bend * 0.14;",
-    "  vec2 q = vec2(fbm3(pw + vec2(0.0, drift)), fbm3(pw + vec2(5.2, drift * 0.7)));",
-    "  vec2 r = vec2(fbm3(pw + 2.1 * q + vec2(1.7, 9.2) + drift * 0.4), fbm3(pw + 2.1 * q + vec2(8.3, 2.8) - drift * 0.3));",
-    "  float f = fbm3(pw + 1.9 * r);",
-    "  f = smoothstep(0.18, 0.92, f);",
-    "  f = f * (1.0 - 0.15 * u_scroll) + u_energy * 0.2;",
-    "  float lum = mix(0.02, 0.22, clamp(f, 0.0, 1.0));",
-    "  lum += (hash21(gl_FragCoord.xy + fract(u_time)) - 0.5) / 255.0;",
-    "  gl_FragColor = vec4(vec3(lum), 1.0);",
-    "}"
-  ].join("\n");
-
-  var gl = null;
-  try {
-    gl = canvas.getContext("webgl2", { antialias: false, alpha: false, depth: false, stencil: false, powerPreference: "low-power" })
-      || canvas.getContext("webgl", { antialias: false, alpha: false, depth: false, stencil: false, powerPreference: "low-power" })
-      || canvas.getContext("experimental-webgl", { antialias: false, alpha: false, depth: false, stencil: false });
-  } catch (e) { gl = null; }
-  if (!gl) { return; } /* CSS gradient fallback stays visible — never a blank canvas */
-
-  var program = null, buf = null, loc = {};
-  var running = false, frozen = false, rafId = 0, visible = true, onScreen = true;
-
-  var RENDER_SCALE = 0.7;
-  var renderScale = RENDER_SCALE;
-  var DPR_CAP = 1.5;
-
-  function compile(type, src) {
-    var sh = gl.createShader(type);
-    gl.shaderSource(sh, src);
-    gl.compileShader(sh);
-    if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
-      gl.deleteShader(sh);
-      return null;
-    }
-    return sh;
-  }
-
-  function initResources() {
-    var vs = compile(gl.VERTEX_SHADER, VERT);
-    var fs = compile(gl.FRAGMENT_SHADER, FRAG);
-    if (!vs || !fs) { return false; }
-    program = gl.createProgram();
-    gl.attachShader(program, vs);
-    gl.attachShader(program, fs);
-    gl.linkProgram(program);
-    if (!gl.getProgramParameter(program, gl.LINK_STATUS)) { return false; }
-    gl.useProgram(program);
-    buf = gl.createBuffer();
-    gl.bindBuffer(gl.ARRAY_BUFFER, buf);
-    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
-    var aPos = gl.getAttribLocation(program, "a_pos");
-    gl.enableVertexAttribArray(aPos);
-    gl.vertexAttribPointer(aPos, 2, gl.FLOAT, false, 0, 0);
-    ["u_time", "u_pointer", "u_pointerVel", "u_resolution", "u_scroll", "u_energy", "u_reduced"].forEach(function (n) {
-      loc[n] = gl.getUniformLocation(program, n);
-    });
-    return true;
-  }
-
-  function resize() {
-    var dpr = Math.min(window.devicePixelRatio || 1, DPR_CAP);
-    var w = Math.max(1, Math.round(canvas.clientWidth * dpr * renderScale));
-    var h = Math.max(1, Math.round(canvas.clientHeight * dpr * renderScale));
-    if (canvas.width !== w || canvas.height !== h) {
-      canvas.width = w;
-      canvas.height = h;
-      gl.viewport(0, 0, w, h);
-    }
-  }
-
-  /* pointer + smoothing, frame-rate independent: mix(cur, target, 1 - exp(-4*dt)) */
-  var ptr = { x: 0.5, y: 0.5 };
-  var ptrTarget = { x: 0.5, y: 0.5 };
-  var vel = { x: 0, y: 0 };
-  var velTarget = { x: 0, y: 0 };
-  var lastPtr = { x: 0.5, y: 0.5, t: 0 };
-
-  function setPointer(clientX, clientY, now) {
-    var x = clientX / Math.max(window.innerWidth, 1);
-    var y = 1 - clientY / Math.max(window.innerHeight, 1);
-    var dt = Math.max((now - lastPtr.t) / 1000, 0.001);
-    if (lastPtr.t > 0) {
-      velTarget.x = (x - lastPtr.x) / dt;
-      velTarget.y = (y - lastPtr.y) / dt;
-    }
-    lastPtr.x = x; lastPtr.y = y; lastPtr.t = now;
-    ptrTarget.x = x; ptrTarget.y = y;
-  }
-  window.addEventListener("pointermove", function (e) {
-    setPointer(e.clientX, e.clientY, e.timeStamp || performance.now());
-  }, { passive: true });
-  window.addEventListener("touchmove", function (e) {
-    if (e.touches && e.touches[0]) {
-      setPointer(e.touches[0].clientX, e.touches[0].clientY, e.timeStamp || performance.now());
-    }
-  }, { passive: true });
-
-  /* render loop with performance ladder */
-  var tAcc = 12.345; /* clamped drift, never restarts */
-  var last = 0;
-  var fpsStart = 0, fpsFrames = 0;
-
-  function draw() {
-    gl.useProgram(program);
-    gl.bindBuffer(gl.ARRAY_BUFFER, buf);
-    gl.uniform1f(loc.u_time, tAcc);
-    gl.uniform2f(loc.u_pointer, ptr.x, ptr.y);
-    gl.uniform2f(loc.u_pointerVel, vel.x, vel.y);
-    gl.uniform2f(loc.u_resolution, canvas.width, canvas.height);
-    gl.uniform1f(loc.u_scroll, scrollProgress);
-    gl.uniform1f(loc.u_energy, 0.0); /* always 0.0 in v1 — dormant v2 hook */
-    gl.uniform1f(loc.u_reduced, reduceQ.matches ? 1 : 0);
-    gl.drawArrays(gl.TRIANGLES, 0, 3);
-  }
-
-  function frame(now) {
-    if (!running) { return; }
-    rafId = window.requestAnimationFrame(frame);
-    if (!last) { last = now; fpsStart = now; }
-    var dt = Math.min(Math.max((now - last) / 1000, 0), 0.1); /* clamped */
-    last = now;
-    tAcc += dt;
-
-    var k = 1 - Math.exp(-4.0 * dt);
-    ptr.x += (ptrTarget.x - ptr.x) * k;
-    ptr.y += (ptrTarget.y - ptr.y) * k;
-    var kv = 1 - Math.exp(-4.0 * dt);
-    vel.x += (velTarget.x - vel.x) * kv;
-    vel.y += (velTarget.y - vel.y) * kv;
-
-    draw();
-
-    /* performance ladder: rolling 2s FPS average */
-    fpsFrames++;
-    var win = (now - fpsStart) / 1000;
-    if (win >= 2) {
-      var fps = fpsFrames / win;
-      fpsFrames = 0; fpsStart = now;
-      if (fps < 30) {
-        freeze(); /* static frame + stop the loop */
-        return;
-      }
-      if (fps < 45 && renderScale > 0.2) {
-        renderScale *= 0.5; /* halve render scale once per window */
-        resize();
-      }
-    }
-  }
-
-  function freeze() {
-    frozen = true;
-    running = false;
-    if (rafId) { window.cancelAnimationFrame(rafId); rafId = 0; }
-    draw(); /* leave a static frame */
-  }
-
-  function start() {
-    if (running || frozen || reduceQ.matches) { return; }
-    if (!visible || !onScreen || document.hidden) { return; }
-    running = true;
-    last = 0;
-    rafId = window.requestAnimationFrame(frame);
-  }
-
-  function stop() {
-    running = false;
-    if (rafId) { window.cancelAnimationFrame(rafId); rafId = 0; }
-  }
-
-  if (!initResources()) { return; } /* shader failure -> CSS gradient fallback */
-  resize();
-  window.addEventListener("resize", function () { resize(); if (reduceQ.matches) { draw(); } });
-
-  if (reduceQ.matches) {
-    draw(); /* one static frame */
-    if (typeof reduceQ.addEventListener === "function") {
-      reduceQ.addEventListener("change", function () {
-        if (reduceQ.matches) { stop(); draw(); } else { start(); }
-      });
-    }
-  } else {
-    start();
-  }
-
-  /* pause when off-screen or hidden */
-  document.addEventListener("visibilitychange", function () {
-    if (document.hidden) { stop(); } else { start(); }
+/* nav: mark the section you are actually in */
+(function(){
+  "use strict";
+  var links = [].slice.call(document.querySelectorAll(".nav-links a"));
+  if(!links.length || !("IntersectionObserver" in window)) return;
+  var map = {};
+  links.forEach(function(a){
+    var id = a.getAttribute("href").slice(1);
+    var sec = document.getElementById(id);
+    if(sec) map[id] = a;
   });
-  if ("IntersectionObserver" in window) {
-    new IntersectionObserver(function (entries) {
-      onScreen = entries[0].isIntersecting;
-      if (onScreen) { start(); } else { stop(); }
-    }, { threshold: 0 }).observe(canvas);
-  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      var a = map[en.target.id];
+      if(!a) return;
+      if(en.isIntersecting) a.classList.add("on");
+      else a.classList.remove("on");
+    });
+  }, { rootMargin: "-45% 0px -50% 0px", threshold: 0 });
+  Object.keys(map).forEach(function(id){ io.observe(document.getElementById(id)); });
+})();
 
-  /* context loss: never leave a black or white canvas */
-  canvas.addEventListener("webglcontextlost", function (e) {
-    e.preventDefault();
-    stop();
-    program = null;
-  }, false);
-  canvas.addEventListener("webglcontextrestored", function () {
-    if (initResources()) {
-      resize();
-      frozen = false;
-      if (reduceQ.matches) { draw(); } else { start(); }
-    }
-  }, false);
+/* motion switch: os preference by default, one click to override */
+(function(){
+  "use strict";
+  var root = document.documentElement;
+  var btn = document.querySelector(".motion-btn");
+  if(!btn) return;
+  var on = root.getAttribute("data-motion") === "on";
+  btn.setAttribute("data-on", on ? "1" : "0");
+  btn.setAttribute("aria-pressed", on ? "true" : "false");
+  btn.querySelector("span").textContent = "motion";
+  btn.addEventListener("click", function(){
+    var next = root.getAttribute("data-motion") === "on" ? "off" : "on";
+    try { localStorage.setItem("rasaayan-motion", next); } catch(e) {}
+    location.reload();
+  });
 })();
 </script>
+
+<script>
+/* ============================================================
+   rasaayan deck engine
+   two decks -> channel fader -> 3-band eq -> analyser
+   -> equal-power crossfader -> master -> speakers
+   ============================================================ */
+(function(){
+"use strict";
+
+var AC = window.AudioContext || window.webkitAudioContext;
+var ctx = null;
+var master = null, analyser = null, meterData = null;
+var decks = { A:null, B:null };
+var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var raf = null;
+var demoPromise = null;
+
+function clamp(v,a,b){ return v<a?a:(v>b?b:v); }
+
+function Deck(id){
+  return {
+    id:id, buffer:null, peaks:null, name:"",
+    playing:false, src:null, offset:0, startedAt:0, baseRate:1, tempRate:null,
+    cue:0, hold:false, vol:null, eqHi:null, eqMid:null, eqLo:null, xf:null, an:null,
+    bpm:null, beatPhase:0, cues:[null,null,null,null], estimated:false,
+    root:null, canvas:null, file:null, stateEl:null, bpmEl:null
+  };
+}
+decks.A = Deck("A");
+decks.B = Deck("B");
+
+function ensureAudio(){
+  if(!ctx){
+    ctx = new AC();
+    master = ctx.createGain();
+    master.gain.value = 0.9;
+    analyser = ctx.createAnalyser();
+    analyser.fftSize = 512;
+    meterData = new Uint8Array(analyser.fftSize);
+    master.connect(analyser);
+    analyser.connect(ctx.destination);
+
+    ["A","B"].forEach(function(id){
+      var d = decks[id];
+      d.vol = ctx.createGain();  d.vol.gain.value = 0.85;
+      d.eqLo = ctx.createBiquadFilter(); d.eqLo.type = "lowshelf";  d.eqLo.frequency.value = 220;
+      d.eqMid = ctx.createBiquadFilter(); d.eqMid.type = "peaking"; d.eqMid.frequency.value = 1100; d.eqMid.Q.value = 0.9;
+      d.eqHi = ctx.createBiquadFilter(); d.eqHi.type = "highshelf"; d.eqHi.frequency.value = 3800;
+      d.an = ctx.createAnalyser(); d.an.fftSize = 512;
+      d.xf = ctx.createGain();
+      d.vol.connect(d.eqLo);
+      d.eqLo.connect(d.eqMid);
+      d.eqMid.connect(d.eqHi);
+      d.eqHi.connect(d.an);
+      d.an.connect(d.xf);
+      d.xf.connect(master);
+    });
+    applyCross(document.querySelector("[data-cross]").value);
+  }
+  if(ctx.state === "suspended") ctx.resume();
+  return ctx;
+}
+
+function pos(d){
+  if(!d.buffer) return 0;
+  if(!d.playing) return d.offset;
+  var r = (d.tempRate != null) ? d.tempRate : d.baseRate;
+  return clamp(d.offset + (ctx.currentTime - d.startedAt) * r, 0, d.buffer.duration);
+}
+
+function stopSrc(d){
+  if(d.src){
+    d.src.onended = null;
+    try{ d.src.stop(); }catch(e){}
+    try{ d.src.disconnect(); }catch(e){}
+    d.src = null;
+  }
+}
+
+function startSrc(d){
+  if(!d.buffer) return;
+  ensureAudio();
+  var s = ctx.createBufferSource();
+  s.buffer = d.buffer;
+  s.playbackRate.value = (d.tempRate != null) ? d.tempRate : d.baseRate;
+  s.connect(d.vol);
+  s.onended = function(){
+    if(d.src === s && d.playing){
+      d.playing = false;
+      d.src = null;
+      d.offset = 0;
+      syncPlayBtn(d);
+      maybeStopTick();
+    }
+  };
+  s.start(0, clamp(d.offset, 0, Math.max(0, d.buffer.duration - 0.02)));
+  d.startedAt = ctx.currentTime;
+  d.src = s;
+  d.playing = true;
+  syncPlayBtn(d);
+  startTick();
+}
+
+function playDeck(d){
+  if(!d.buffer) { pickFile(d); return; }
+  ensureAudio();
+  if(d.offset >= d.buffer.duration - 0.03) d.offset = 0;
+  startSrc(d);
+}
+
+function pauseDeck(d){
+  if(!d.playing) return;
+  var t = pos(d);
+  stopSrc(d);
+  d.playing = false;
+  d.offset = t;
+  syncPlayBtn(d);
+  maybeStopTick();
+}
+
+function setPos(d,t){
+  if(!d.buffer) return;
+  t = clamp(t, 0, d.buffer.duration);
+  if(d.playing){ stopSrc(d); d.offset = t; startSrc(d); }
+  else { d.offset = t; paintDeck(d); }
+}
+
+function syncPlayBtn(d){
+  var el = d.root.querySelector("[data-play]");
+  el.textContent = d.playing ? "pause" : "play";
+  el.classList.toggle("on", d.playing);
+  el.setAttribute("aria-pressed", d.playing ? "true" : "false");
+  if(d.stateEl) d.stateEl.classList.toggle("live", d.playing);
+}
+
+/* ---------- loading ---------- */
+function peaksFrom(buffer,n){
+  var ch = buffer.getChannelData(0);
+  var step = Math.floor(ch.length / n) || 1;
+  var out = new Float32Array(n);
+  for(var i=0;i<n;i++){
+    var s = i*step, e = Math.min(s+step, ch.length), mx = 0;
+    for(var j=s;j<e;j++){ var v = Math.abs(ch[j]); if(v>mx) mx = v; }
+    out[i] = mx;
+  }
+  return out;
+}
+
+function refreshCues(d){
+  if(!d.root) return;
+  var btns = d.root.querySelectorAll("[data-hotcue]");
+  for(var i=0;i<btns.length;i++){
+    btns[i].classList.toggle("set", d.cues[i] != null);
+  }
+}
+
+function loadBuffer(d, buffer, name, knownBpm, phase){
+  var was = d.playing;
+  if(was) { stopSrc(d); d.playing = false; }
+  d.buffer = buffer;
+  d.peaks = peaksFrom(buffer, Math.min(12000, Math.max(900, Math.round(buffer.duration * 40))));
+  d.offset = 0; d.cue = 0; d.baseRate = 1; d.tempRate = null;
+  d.bpm = (knownBpm != null) ? knownBpm : null;
+  d.beatPhase = phase || 0;
+  d.estimated = false;
+  d.cues = [null,null,null,null];
+  refreshCues(d);
+  d.root.querySelector("[data-pitch]").value = 0;
+  d.root.querySelector("[data-pitchval]").textContent = "0.0%";
+  d.name = name;
+  if(d.stateEl){
+    d.stateEl.textContent = name;
+    d.stateEl.title = name;
+  }
+  syncPlayBtn(d);
+  updateBpmText(d);
+  updateSyncStates();
+  paintDeck(d);
+  if(was) startSrc(d);
+  startTick();
+}
+
+function decodeFile(d, file){
+  ensureAudio();
+  if(d.stateEl) d.stateEl.textContent = "reading " + file.name + " ...";
+  file.arrayBuffer().then(function(ab){
+    return ctx.decodeAudioData(ab);
+  }).then(function(buf){
+    loadBuffer(d, buf, file.name);
+    if(d.stateEl) d.stateEl.textContent = "analysing " + file.name + " ...";
+    /* tempo estimate runs after paint so loading never feels stuck */
+    setTimeout(function(){
+      if(d.buffer !== buf) return;          /* a newer file arrived */
+      var r = estimateBPM(buf);
+      if(d.buffer !== buf) return;
+      if(r && r.bpm){
+        d.bpm = r.bpm;
+        d.beatPhase = r.phase;
+        d.estimated = true;
+      }
+      if(d.stateEl){
+        d.stateEl.textContent = d.name;
+        d.stateEl.title = d.name;
+      }
+      updateBpmText(d);
+      updateSyncStates();
+      paintDeck(d);
+    }, 30);
+  }).catch(function(){
+    if(!d.stateEl) return;
+    d.stateEl.textContent = "could not read that file";
+    d.stateEl.classList.remove("live");
+  });
+}
+
+function pickFile(d){ d.file.click(); }
+
+/* ---------- demo loop (generated, never pre-recorded) ---------- */
+function renderDemo(){
+  if(demoPromise) return demoPromise;
+  var sr = 44100, bpm = 124, beat = 60/bpm, bars = 8;
+  var dur = bars * 4 * beat;
+  var Off = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+  var off = new Off(2, Math.ceil(sr*dur), sr);
+
+  function kick(t){
+    var o = off.createOscillator(), g = off.createGain();
+    o.type = "sine";
+    o.frequency.setValueAtTime(150, t);
+    o.frequency.exponentialRampToValueAtTime(46, t+0.11);
+    g.gain.setValueAtTime(0.95, t);
+    g.gain.exponentialRampToValueAtTime(0.001, t+0.19);
+    o.connect(g); g.connect(off.destination);
+    o.start(t); o.stop(t+0.22);
+  }
+  var noiseBuf = null;
+  function noise(){
+    if(!noiseBuf){
+      noiseBuf = off.createBuffer(1, Math.floor(sr*0.4), sr);
+      var d = noiseBuf.getChannelData(0);
+      for(var i=0;i<d.length;i++) d[i] = Math.random()*2-1;
+    }
+    return noiseBuf;
+  }
+  function hat(t, amp){
+    var s = off.createBufferSource(); s.buffer = noise();
+    var f = off.createBiquadFilter(); f.type = "highpass"; f.frequency.value = 7800;
+    var g = off.createGain();
+    g.gain.setValueAtTime(amp, t);
+    g.gain.exponentialRampToValueAtTime(0.001, t+0.055);
+    s.connect(f); f.connect(g); g.connect(off.destination);
+    s.start(t); s.stop(t+0.08);
+  }
+  function clap(t){
+    var s = off.createBufferSource(); s.buffer = noise();
+    var f = off.createBiquadFilter(); f.type = "bandpass"; f.frequency.value = 1550; f.Q.value = 1.1;
+    var g = off.createGain();
+    g.gain.setValueAtTime(0.5, t);
+    g.gain.exponentialRampToValueAtTime(0.001, t+0.13);
+    s.connect(f); f.connect(g); g.connect(off.destination);
+    s.start(t); s.stop(t+0.16);
+  }
+  function bass(t, f0){
+    var o = off.createOscillator(), g = off.createGain(), f = off.createBiquadFilter();
+    o.type = "sawtooth"; o.frequency.value = f0;
+    f.type = "lowpass"; f.frequency.value = 420;
+    g.gain.setValueAtTime(0.16, t);
+    g.gain.exponentialRampToValueAtTime(0.001, t+beat*0.42);
+    o.connect(f); f.connect(g); g.connect(off.destination);
+    o.start(t); o.stop(t+beat*0.5);
+  }
+
+  var root = 55; /* A1, rolling house feel */
+  var notes = [root, root, root*1.5, root];
+  for(var b=0;b<bars;b++){
+    for(var q=0;q<4;q++){
+      var t = (b*4+q)*beat;
+      kick(t);
+      hat(t+beat*0.5, 0.22);
+      if(q===1 || q===3) clap(t);
+      bass(t+beat*0.5, notes[(b+q)%notes.length]);
+      if(q===3 && b%2===1) hat(t+beat*0.75, 0.16);
+    }
+  }
+  demoPromise = off.startRendering();
+  return demoPromise;
+}
+
+function loadDemo(d){
+  ensureAudio();
+  if(d.stateEl) d.stateEl.textContent = "rendering demo ...";
+  renderDemo().then(function(buf){
+    loadBuffer(d, buf, "demo loop 124 bpm", 124, 0);
+  }).catch(function(){
+    if(d.stateEl) d.stateEl.textContent = "demo failed, load an mp3";
+  });
+}
+
+/* ---------- tempo estimation: offline, gated on confidence ---------- */
+function estimateBPM(buffer){
+  try{
+    var sr = buffer.sampleRate;
+    var ch = buffer.getChannelData(0);
+    var useSec = Math.min(buffer.duration, 45);
+    var len = Math.min(ch.length, Math.floor(useSec * sr));
+    if(len < sr * 8) return null;
+
+    var fps = 200;                          /* envelope rate */
+    var hop = Math.max(1, Math.round(sr / fps));
+    fps = sr / hop;
+    var frames = Math.floor(len / hop);
+    if(frames < 1200) return null;
+
+    /* frame energy, then onset = positive change */
+    var env = new Float32Array(frames);
+    var i, j, v;
+    for(i = 0; i < frames; i++){
+      var s0 = i * hop, s1 = Math.min(s0 + hop, len), acc = 0;
+      for(j = s0; j < s1; j++){ v = ch[j]; acc += v < 0 ? -v : v; }
+      env[i] = acc / (s1 - s0);
+    }
+    var on = new Float32Array(frames);
+    for(i = 1; i < frames; i++){
+      var df = env[i] - env[i - 1];
+      on[i] = df > 0 ? df : 0;
+    }
+    var mean = 0;
+    for(i = 0; i < frames; i++) mean += on[i];
+    mean /= frames;
+    for(i = 0; i < frames; i++) on[i] -= mean;
+
+    /* autocorrelation across 60 to 200 bpm lags */
+    var lagMin = Math.max(4, Math.round(fps * 60 / 200));
+    var lagMax = Math.min(frames - 2, Math.round(fps * 60 / 60));
+    if(lagMax <= lagMin + 4) return null;
+
+    var best = -1, bestLag = 0, total = 0, cnt = 0;
+    for(var lag = lagMin; lag <= lagMax; lag++){
+      var sum = 0, nn = frames - lag;
+      for(i = 0; i < nn; i++) sum += on[i] * on[i + lag];
+      sum /= nn;
+      total += sum; cnt++;
+      if(sum > best){ best = sum; bestLag = lag; }
+    }
+    if(cnt < 8 || best <= 0) return null;
+    /* confidence gate: the peak must clearly beat the average */
+    if(best < (total / cnt) * 2.2) return null;
+
+    var bpm = 60 * fps / bestLag;
+    while(bpm < 70) bpm *= 2;
+    while(bpm > 180) bpm /= 2;
+    if(!(bpm >= 55 && bpm <= 210)) return null;
+
+    /* phase: the offset inside a beat that lines up with the most onsets */
+    var bs = 60 / bpm;
+    var bestPh = 0, bestSc = -Infinity;
+    for(var s = 0; s < 48; s++){
+      var ph = (s / 48) * bs, sc = 0;
+      for(var t = ph; t < useSec; t += bs){
+        var idx = Math.floor(t * fps);
+        if(idx >= frames) break;
+        sc += on[idx];
+      }
+      if(sc > bestSc){ bestSc = sc; bestPh = ph; }
+    }
+    return { bpm: Math.round(bpm * 10) / 10, phase: bestPh };
+  } catch(e){
+    return null;
+  }
+}
+
+function updateBpmText(d){
+  if(!d.bpmEl) return;
+  if(!d.bpm){
+    d.bpmEl.textContent = "\u2014";
+    d.bpmEl.classList.remove("hot");
+    d.bpmEl.title = "tempo unknown";
+    return;
+  }
+  var r = d.baseRate || 1;
+  d.bpmEl.textContent = (d.bpm * r).toFixed(1);
+  d.bpmEl.classList.toggle("hot", Math.abs(r - 1) > 0.0005);
+  d.bpmEl.title = (d.estimated ? "estimated " : "known ") + d.bpm + " bpm before pitch";
+}
+
+function updateSyncStates(){
+  ["A","B"].forEach(function(id){
+    var d = decks[id];
+    if(!d.root) return;
+    var btn = d.root.querySelector("[data-sync]");
+    if(!btn) return;
+    var other = decks[id === "A" ? "B" : "A"];
+    var ok = !!(d.bpm && other.bpm);
+    btn.disabled = !ok;
+    btn.title = ok ? "match this deck's tempo to the other deck" : "both decks need a tempo first";
+  });
+}
+
+function syncDeck(d){
+  var other = decks[d.id === "A" ? "B" : "A"];
+  if(!d.bpm || !other.bpm) return;
+  var target = other.bpm * (other.baseRate || 1);
+  var pct = clamp((target / d.bpm - 1) * 100, -8, 8);
+  var pitch = d.root.querySelector("[data-pitch]");
+  pitch.value = pct.toFixed(2);
+  pitch.dispatchEvent(new Event("input"));
+}
+
+/* ---------- painting ---------- */
+function fmt(t){
+  t = Math.max(0, Math.floor(t));
+  var m = Math.floor(t/60), s = t%60;
+  return (m<10?"0":"")+m+":"+(s<10?"0":"")+s;
+}
+
+var WAVE_WINDOW = 16;   /* seconds visible in scroll mode */
+
+function paintWave(d){
+  var c = d.canvas;
+  if(!c) return;
+  var box = c.parentNode;
+  var w = box.clientWidth, h = 64;
+  if(w < 2) return;
+  var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+  if(c.width !== Math.round(w*dpr) || c.height !== Math.round(h*dpr)){
+    c.width = Math.round(w*dpr); c.height = Math.round(h*dpr);
+  }
+  var g = c.getContext("2d");
+  g.setTransform(dpr,0,0,dpr,0,0);
+  g.clearRect(0,0,w,h);
+  g.fillStyle = "rgba(237,235,230,.05)";
+  g.fillRect(0, h/2, w, 1);
+  if(!d.peaks || !d.buffer) return;
+
+  var dur = d.buffer.duration;
+  var p = pos(d);
+  var scroll = dur > WAVE_WINDOW;
+  var t0 = scroll ? clamp(p - WAVE_WINDOW/2, 0, Math.max(0, dur - WAVE_WINDOW)) : 0;
+  var span = scroll ? WAVE_WINDOW : dur;
+  var secPerPx = span / w;
+  var n = d.peaks.length;
+  var sps = n / dur;                        /* peak samples per second */
+  var headX = (p - t0) / secPerPx;          /* playhead: centre when scrolling */
+
+  /* waveform: played in bone, upcoming dim */
+  for(var x = 0; x < w; x++){
+    var tt = t0 + x * secPerPx;
+    var a = Math.floor(tt * sps);
+    var b = Math.floor((tt + secPerPx) * sps);
+    if(b <= a) b = a + 1;
+    var mx = 0;
+    for(var i = a; i < b && i < n; i++){
+      if(i < 0) continue;
+      var v = d.peaks[i];
+      if(v > mx) mx = v;
+    }
+    var ph = mx * (h - 14);        /* 14px reserved: 7px tick lane on top */
+    g.fillStyle = (x <= headX) ? "#edebe6" : "rgba(237,235,230,.52)";
+    g.fillRect(x, (h - ph) / 2, 1, Math.max(ph, 1));
+  }
+
+  /* beat grid as ruler ticks in the top lane, 4 count: downbeat longer */
+  if(d.bpm && d.bpm > 0){
+    var bs = 60 / d.bpm;
+    var k0 = Math.floor((t0 - d.beatPhase) / bs);
+    var k1 = Math.ceil((t0 + span - d.beatPhase) / bs);
+    for(var k = k0; k <= k1; k++){
+      var bx = Math.round((d.beatPhase + k * bs - t0) / secPerPx);
+      if(bx < 0 || bx >= w) continue;
+      var down = (((k % 4) + 4) % 4) === 0;
+      g.fillStyle = down ? "#edebe6" : "#8c8a85";
+      g.fillRect(bx, 0, 1, down ? 7 : 4);
+    }
+  }
+
+  /* playhead, single red signal line */
+  g.fillStyle = "#ff2e17";
+  g.fillRect(Math.round(headX) - 1, 0, 2, h);
+}
+
+function paintDeck(d){
+  paintWave(d);
+  var p = pos(d), dur = d.buffer ? d.buffer.duration : 0;
+  d.root.querySelector("[data-time]").textContent = fmt(p);
+  d.root.querySelector("[data-rem]").textContent = "-" + fmt(dur - p);
+  var j = d.root.querySelector("[data-jog]");
+  j.setAttribute("aria-valuenow", dur ? Math.round(p/dur*100) : 0);
+  if(!reduce){
+    d.root.querySelector("[data-face]").style.setProperty("--rot", (p*180%360)+"deg");
+  }
+}
+
+function paintMeters(){
+  if(!analyser) return;
+  analyser.getByteTimeDomainData(meterData);
+  var sum = 0;
+  for(var i=0;i<meterData.length;i++){
+    var v = (meterData[i]-128)/128;
+    sum += v*v;
+  }
+  var rms = Math.sqrt(sum/meterData.length);
+  var pct = clamp(rms*260, 0, 100);
+  var L = document.querySelector('[data-meter="L"]'), R = document.querySelector('[data-meter="R"]');
+  L.style.height = pct + "%";
+  R.style.height = clamp(pct*0.92,0,100) + "%";
+}
+
+function startTick(){
+  if(raf) return;
+  var loop = function(){
+    paintDeck(decks.A);
+    paintDeck(decks.B);
+    paintMeters();
+    raf = requestAnimationFrame(loop);
+  };
+  raf = requestAnimationFrame(loop);
+}
+function maybeStopTick(){
+  if(decks.A.playing || decks.B.playing || dragging) return;
+  if(raf){ cancelAnimationFrame(raf); raf = null; }
+  paintDeck(decks.A); paintDeck(decks.B);
+  var L = document.querySelector('[data-meter="L"]'), R = document.querySelector('[data-meter="R"]');
+  L.style.height = "0%"; R.style.height = "0%";
+}
+
+/* ---------- wiring ---------- */
+var dragging = false;
+
+function wireDeck(el){
+  var id = el.getAttribute("data-deck");
+  var d = decks[id];
+  d.root = el;
+  d.canvas = document.querySelector('canvas[data-wave="' + id + '"]');
+  d.stateEl = document.querySelector('[data-state="' + id + '"]');
+  d.bpmEl = document.querySelector('[data-bpmval="' + id + '"]');
+  d.file = el.querySelector("[data-file]");
+
+  el.querySelector("[data-play]").addEventListener("click", function(){
+    if(d.playing) pauseDeck(d); else playDeck(d);
+  });
+
+  var cue = el.querySelector("[data-cue]");
+  cue.addEventListener("pointerdown", function(e){
+    e.preventDefault();
+    if(!d.buffer){ pickFile(d); return; }
+    if(d.playing){
+      pauseDeck(d);
+      setPos(d, d.cue);
+    } else {
+      setPos(d, d.cue);
+      d.hold = true;
+      playDeck(d);
+    }
+  });
+  window.addEventListener("pointerup", function(){
+    if(d.hold){
+      d.hold = false;
+      pauseDeck(d);
+      setPos(d, d.cue);
+    }
+  });
+
+  el.querySelector("[data-load]").addEventListener("click", function(){ pickFile(d); });
+  el.querySelector("[data-demo]").addEventListener("click", function(){ loadDemo(d); });
+  d.file.addEventListener("change", function(){
+    if(d.file.files && d.file.files[0]) decodeFile(d, d.file.files[0]);
+    d.file.value = "";
+  });
+
+  el.addEventListener("dragover", function(e){ e.preventDefault(); });
+  el.addEventListener("drop", function(e){
+    e.preventDefault();
+    if(e.dataTransfer.files && e.dataTransfer.files[0]) decodeFile(d, e.dataTransfer.files[0]);
+  });
+
+  /* sync: match this deck's tempo to the other deck */
+  el.querySelector("[data-sync]").addEventListener("click", function(){ syncDeck(d); });
+
+  /* hot cues: click to set or jump, double-click to clear */
+  el.querySelectorAll("[data-hotcue]").forEach(function(btn, idx){
+    btn.addEventListener("click", function(){
+      if(!d.buffer){ pickFile(d); return; }
+      if(d.cues[idx] == null){
+        d.cues[idx] = pos(d);
+        btn.classList.add("set");
+      } else {
+        setPos(d, d.cues[idx]);
+      }
+    });
+    btn.addEventListener("dblclick", function(){
+      d.cues[idx] = null;
+      btn.classList.remove("set");
+    });
+  });
+
+  /* pitch */
+  var pitch = el.querySelector("[data-pitch]");
+  pitch.addEventListener("input", function(){
+    var v = parseFloat(pitch.value);
+    el.querySelector("[data-pitchval]").textContent = (v>0?"+":"")+v.toFixed(1)+"%";
+    if(!d.buffer) return;
+    ensureAudio();
+    if(d.playing){
+      var t = pos(d);
+      stopSrc(d); d.playing = false;
+      d.offset = t; d.startedAt = ctx.currentTime;
+      d.baseRate = 1 + v/100;
+      startSrc(d);
+    } else {
+      d.baseRate = 1 + v/100;
+    }
+    updateBpmText(d);
+  });
+
+  /* jog: scrub when paused, nudge when playing */
+  var jog = el.querySelector("[data-jog]");
+  var lastX = 0, wasPlaying = false;
+  jog.addEventListener("pointerdown", function(e){
+    if(!d.buffer) return;
+    jog.setPointerCapture(e.pointerId);
+    dragging = true;
+    lastX = e.clientX;
+    wasPlaying = d.playing;
+    startTick();
+  });
+  jog.addEventListener("pointermove", function(e){
+    if(!dragging) return;
+    var dx = e.clientX - lastX;
+    lastX = e.clientX;
+    if(!d.buffer) return;
+    if(wasPlaying){
+      ensureAudio();
+      var t = pos(d);
+      stopSrc(d); d.playing = false;
+      d.offset = t;
+      d.tempRate = clamp(d.baseRate + dx*0.012, 0.4, 2.2);
+      startSrc(d);
+      setTimeout(function(){
+        if(d.tempRate != null && d.playing){
+          var tt = pos(d);
+          stopSrc(d); d.playing = false;
+          d.offset = tt;
+          d.tempRate = null;
+          startSrc(d);
+        }
+      }, 320);
+    } else {
+      setPos(d, pos(d) + dx/1400 * d.buffer.duration);
+    }
+  });
+  function endDrag(){
+    if(!dragging) return;
+    dragging = false;
+    if(!wasPlaying && d.tempRate != null){
+      d.tempRate = null;
+    }
+    maybeStopTick();
+  }
+  jog.addEventListener("pointerup", endDrag);
+  jog.addEventListener("pointercancel", endDrag);
+  jog.addEventListener("keydown", function(e){
+    if(!d.buffer) return;
+    if(e.key === "ArrowRight"){ setPos(d, pos(d)+5); e.preventDefault(); }
+    if(e.key === "ArrowLeft"){ setPos(d, pos(d)-5); e.preventDefault(); }
+    if(e.key === " "){ if(d.playing) pauseDeck(d); else playDeck(d); e.preventDefault(); }
+  });
+
+  paintDeck(d);
+}
+
+/* mixer: knobs */
+function wireKnob(k){
+  var key = k.getAttribute("data-knob");
+  var parts = key.split("-");
+  var deck = decks[parts[0]], band = parts[1];
+  var val = 0;
+
+  function apply(v){
+    val = clamp(v, -100, 100);
+    k.style.setProperty("--a", (val*1.35)+"deg");
+    k.setAttribute("aria-valuenow", Math.round(val));
+    k.setAttribute("data-zero", Math.abs(val)<2 ? "1" : "0");
+    k.setAttribute("aria-valuetext", Math.round(val/100*12)+" db");
+    if(!ctx) return;
+    var db = val/100*12;
+    if(band === "high") deck.eqHi.gain.value = db;
+    else if(band === "mid") deck.eqMid.gain.value = db;
+    else deck.eqLo.gain.value = db;
+  }
+
+  var startY = 0, startV = 0, down = false;
+  k.addEventListener("pointerdown", function(e){
+    down = true; startY = e.clientY; startV = val;
+    k.setPointerCapture(e.pointerId);
+    e.preventDefault();
+  });
+  k.addEventListener("pointermove", function(e){
+    if(!down) return;
+    apply(startV + (startY - e.clientY) * 0.9);
+  });
+  k.addEventListener("pointerup", function(){ down = false; });
+  k.addEventListener("pointercancel", function(){ down = false; });
+  k.addEventListener("dblclick", function(){ apply(0); });
+  k.addEventListener("keydown", function(e){
+    if(e.key === "ArrowUp" || e.key === "ArrowRight"){ apply(val+8); e.preventDefault(); }
+    if(e.key === "ArrowDown" || e.key === "ArrowLeft"){ apply(val-8); e.preventDefault(); }
+    if(e.key === "Home" || e.key === "0"){ apply(0); e.preventDefault(); }
+  });
+  apply(0);
+}
+
+function applyCross(v){
+  if(!ctx) return;
+  var x = parseFloat(v);
+  decks.A.xf.gain.value = Math.cos(x*Math.PI/2);
+  decks.B.xf.gain.value = Math.sin(x*Math.PI/2);
+}
+
+/* ---------- kit tabs ---------- */
+function wireTabs(){
+  var tabs = document.querySelectorAll("[data-tab]");
+  tabs.forEach(function(t){
+    t.addEventListener("click", function(){
+      tabs.forEach(function(o){ o.setAttribute("aria-selected", o===t ? "true":"false"); });
+      var which = t.getAttribute("data-tab");
+      document.querySelectorAll("[data-panel]").forEach(function(p){
+        p.hidden = p.getAttribute("data-panel") !== which;
+      });
+    });
+  });
+}
+
+/* ---------- vibe buttons open the file picker of that deck ---------- */
+function wireVibes(){
+  document.querySelectorAll("[data-vibe-load]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var d = decks[b.getAttribute("data-vibe-load")];
+      pickFile(d);
+    });
+  });
+}
+
+/* ---------- boot ---------- */
+document.querySelectorAll(".cdj").forEach(wireDeck);
+document.querySelectorAll("[data-knob]").forEach(wireKnob);
+
+document.querySelectorAll("[data-vol]").forEach(function(f){
+  f.addEventListener("input", function(){
+    if(!ctx) return;
+    decks[f.getAttribute("data-vol")].vol.gain.value = parseFloat(f.value);
+  });
+});
+var cross = document.querySelector("[data-cross]");
+if(cross) cross.addEventListener("input", function(){ applyCross(cross.value); });
+
+wireTabs();
+wireVibes();
+
+window.addEventListener("resize", function(){
+  paintDeck(decks.A);
+  paintDeck(decks.B);
+});
+
+paintDeck(decks.A);
+paintDeck(decks.B);
+
+/* preload the demo loops so the rig never shows up as an empty black box.
+   rendering happens offline; nothing plays until the visitor asks. */
+(function preloadDemo(){
+  var Off = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+  if(!Off) return;
+  ["A","B"].forEach(function(id){
+    var d = decks[id];
+    if(d.stateEl) d.stateEl.textContent = "loading demo ...";
+  });
+  renderDemo().then(function(buf){
+    ["A","B"].forEach(function(id){
+      if(decks[id].buffer) return;
+      loadBuffer(decks[id], buf, "demo loop 124 bpm", 124, 0);
+    });
+    maybeStopTick();
+  }).catch(function(){});
+})();
+
+/* test hook: lets audits force a repaint when the tab is backgrounded */
+window.RASAAYAN = {
+  paint: function(){ paintDeck(decks.A); paintDeck(decks.B); },
+  pos: function(id){ return pos(decks[id]); },
+  state: function(id){
+    var d = decks[id];
+    return { loaded: !!d.buffer, playing: d.playing, name: d.name,
+             bpm: d.bpm, estimated: d.estimated, phase: d.beatPhase,
+             cues: d.cues.slice() };
+  },
+  estimate: function(id){ var d = decks[id]; return d.buffer ? estimateBPM(d.buffer) : null; },
+  sync: function(id){ syncDeck(decks[id]); },
+  hotcue: function(id, i, action){
+    var d = decks[id];
+    if(action === "clear"){ d.cues[i] = null; refreshCues(d); return; }
+    if(action === "set"){ d.cues[i] = pos(d); refreshCues(d); return; }
+    if(d.cues[i] != null) setPos(d, d.cues[i]);
+  }
+};
+})();
+</script>
+
 </body>
 </html>

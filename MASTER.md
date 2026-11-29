@@ -196,3 +196,44 @@ DEFINITION OF DONE: see §8.
 - v2 (artist's ask): CDJ-style interactive screen mid-page (genre browse, synthesized loop on PLAY, 8 sound pads, real spectrum bars) — WebAudio only, no sample files, behind the user-gesture gate. `u_energy` is the hook already shipped at 0.0.
 - v3 candidates (from the artist's GitHub research doc; MIT/BSD but HARD STOPS forbid pasting code — reimplement generically): WebGL-Fluid-Simulation-style real fluid ink (16.8k★), clubber-style FFT band energy, wavesurfer-style rolling waveform, scratchable-turntable jog-wheel physics.
 - Live style references (verified in research): MENSCH (pointer-tracked WebGL shader = our hero mechanic), slerp.audio (audio-reactive WebGL + VDJ deck = v2 direction), Paul Kalkbrenner official site (numbered sections, clean big-artist model), Awwwards Music & Sound category.
+
+---
+
+## v5 rebuild — 2026-11-29 (opencode)
+
+Rebuilt on top of MiMo's editorial spine. The artist said v4 read as "very static"
+and asked for real CDJ players plus a page that "breathes" on scroll.
+
+### What changed
+- Deck section rewritten as two CDJ-3000-style units: metal top plate, LCD screen
+  with scrolling waveform and beat grid, 206px jog with red position mark,
+  vertical tempo fader, four hot cue pads, round cue/play buttons.
+- DJM-style mixer kept: two channels, 3-band EQ, channel faders, equal-power
+  crossfader, live level meters.
+- The Web Audio engine is unchanged and still works: two decks, file upload and
+  drag-drop, offline BPM estimator with a confidence gate, sync, hot cues.
+- Both decks preload a synthesized 124 bpm loop on page load. Nothing plays
+  until the visitor presses play.
+- Scroll motion: hero block drifts and fades as one, photos parallax, blocks
+  rise into place once, a red progress line fills under the nav, genre strip
+  marquees slowly. No scroll hijacking.
+- Motion control in the nav. The artist's Windows has animation effects off,
+  which makes Chrome report prefers-reduced-motion: reduce. Motion is on by
+  default here because it is part of the design; tap MOTION to stop it.
+- Photography: five free-to-use Unsplash images in web/img/. All are stock
+  placeholders and must be replaced with the artist's own photos before the
+  kit is sent to promoters.
+- Single accent red #ff2e17. Sharp layout, round hardware only.
+
+### Still open
+- Artist's own photos, own tracks, and final vibe set lists.
+- [TBC] items: Zomaland / Westin / Onyx year, BNTR / BUNKER / Daily All Day
+  dates, phone number, BVRTT vs BNTR, commercial proof point, Bollywood.
+- Desktop 3-column deck layout needs a check on a real laptop. Automation
+  viewport was narrow, so only the stacked layout could be verified.
+
+### Verified
+- 0 console errors, no broken images, no horizontal overflow.
+- Play advances position, meters respond, pitch +6.6% reads 132.2 bpm,
+  sync copies tempo A to B, hot cue set/jump works.
+- Preload, reveals, progress bar and marquee confirmed with motion on.
