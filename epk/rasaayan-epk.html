@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RASAAYAN — Booking EPK</title>
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 210mm; height: 297mm; background: #070609; }
+body {
+  color: #fff9f0;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  line-height: 1.42;
+}
+.mono { font-family: "SF Mono", Menlo, Consolas, monospace; }
+.page {
+  width: 210mm; height: 297mm;
+  padding: 11mm 13mm 9mm;
+  display: flex; flex-direction: column;
+  background:
+    radial-gradient(120mm 70mm at 100% 0%, rgba(255,62,165,.16), transparent 70%),
+    radial-gradient(100mm 70mm at 0% 100%, rgba(31,227,212,.09), transparent 70%),
+    #070609;
+  overflow: hidden;
+}
+.topbar {
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 7pt; letter-spacing: .16em; text-transform: uppercase;
+  color: #b9b2c4; border-bottom: 1px solid rgba(255,249,240,.18);
+  padding-bottom: 3mm; margin-bottom: 5mm;
+}
+.topbar b { color: #ff3ea5; font-weight: 600; }
+.hero { display: flex; align-items: flex-end; justify-content: space-between; gap: 6mm; }
+.wordmark {
+  font-size: 54pt; line-height: .86; letter-spacing: -.045em; font-weight: 800;
+}
+.role {
+  text-align: right; padding-bottom: 1.5mm;
+  font-size: 7.4pt; letter-spacing: .14em; text-transform: uppercase; color: #b9b2c4; line-height: 1.7;
+}
+.role b { color: #fff9f0; font-weight: 600; }
+.rule { height: 2px; background: linear-gradient(90deg, #ff3ea5 0%, #ffe23d 35%, #1fe3d4 65%, transparent 100%); margin: 4.5mm 0 4.5mm; }
+.statement { font-size: 17.5pt; line-height: 1.18; font-weight: 700; letter-spacing: -.015em; max-width: 168mm; }
+.statement em { font-style: normal; color: #ff3ea5; }
+.short { margin-top: 2.6mm; font-size: 9.3pt; line-height: 1.5; color: #d6d0de; max-width: 172mm; }
+.short b { color: #fff9f0; font-weight: 600; }
+.cols { display: grid; grid-template-columns: 1fr 62mm; gap: 8mm; margin-top: 6mm; flex: 1; min-height: 0; }
+.section { margin-bottom: 4.2mm; }
+.label {
+  font-size: 6.8pt; letter-spacing: .17em; text-transform: uppercase; color: #1fe3d4;
+  margin-bottom: 1.8mm; font-family: "SF Mono", Menlo, Consolas, monospace;
+}
+.label span { color: #ff3ea5; margin-right: 1.5mm; }
+.label.dim { color: #ffe23d; }
+.list { list-style: none; }
+.list li {
+  display: grid; grid-template-columns: 39mm 1fr;
+  column-gap: 3mm; padding: 1.15mm 0;
+  border-top: 1px solid rgba(255,249,240,.10);
+  font-size: 8.1pt; line-height: 1.35;
+}
+.list li:first-child { border-top: 0; }
+.list .room { font-weight: 700; color: #fff9f0; }
+.list .what { color: #c9c3d4; }
+.list .what b { color: #fff9f0; font-weight: 600; }
+.also { font-size: 7.9pt; line-height: 1.5; color: #c9c3d4; margin-top: 1.4mm; }
+.also b { color: #fff9f0; font-weight: 600; }
+.para { font-size: 8.2pt; line-height: 1.52; color: #d6d0de; }
+.para b { color: #fff9f0; font-weight: 600; }
+.para + .para { margin-top: 1.3mm; }
+.offer { margin-top: 1.8mm; display: grid; grid-template-columns: 1fr 1fr; gap: 1.6mm 2.5mm; }
+.offer div {
+  border: 1px solid rgba(255,249,240,.16); border-radius: 1.2mm; padding: 1.6mm 2mm;
+  font-size: 7.3pt; line-height: 1.3; color: #d6d0de;
+}
+.offer div b { display: block; color: #fff9f0; font-size: 7.7pt; margin-bottom: .3mm; }
+.card {
+  border: 1px solid rgba(255,249,240,.24); border-radius: 2mm;
+  padding: 4.2mm 4.2mm 3.8mm; background: rgba(17,14,23,.72);
+}
+.card .label { margin-bottom: 2.4mm; }
+.fee { font-size: 16pt; font-weight: 700; letter-spacing: -.02em; color: #fff9f0; line-height: 1.1; }
+.fee small { display: block; font-size: 7.2pt; font-weight: 500; letter-spacing: .02em; color: #b9b2c4; margin-top: 1.1mm; line-height: 1.4; }
+.fine { margin-top: 2.4mm; font-size: 7.5pt; line-height: 1.5; color: #c9c3d4; }
+.fine b { color: #fff9f0; font-weight: 600; }
+.mail { display: block; margin-top: 3.2mm; padding-top: 2.8mm; border-top: 1px solid rgba(255,249,240,.14); font-size: 10.4pt; color: #ff3ea5; text-decoration: none; font-weight: 600; letter-spacing: -.01em; }
+.contactrow { margin-top: 2.2mm; font-size: 7.4pt; letter-spacing: .05em; color: #c9c3d4; line-height: 1.6; }
+.contactrow b { color: #fff9f0; font-weight: 600; }
+.links { list-style: none; margin-top: 2.4mm; padding-top: 2.4mm; border-top: 1px solid rgba(255,249,240,.14); }
+.links li { display: flex; justify-content: space-between; gap: 2mm; font-size: 7.2pt; padding: .65mm 0; color: #b9b2c4; }
+.links li b { color: #fff9f0; font-weight: 600; letter-spacing: .02em; }
+.links li span { text-align: right; }
+.footer {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-top: 3.5mm; padding-top: 2.6mm; border-top: 1px solid rgba(255,249,240,.18);
+  font-size: 6.6pt; letter-spacing: .13em; text-transform: uppercase; color: #8f88a0;
+}
+.footer b { color: #fff9f0; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="topbar mono">
+    <span><b>rasaayan</b> / booking epk</span>
+    <span>pune, india / 2026 &ndash; 27</span>
+  </div>
+
+  <div class="hero">
+    <div class="wordmark">rasaayan</div>
+    <div class="role mono">
+      <b>DJ / Producer / Live A/V</b><br>
+      Chirag Anand<br>
+      15 years behind the decks
+    </div>
+  </div>
+  <div class="rule"></div>
+
+  <p class="statement">Groovy, <em>bassline-led house</em> with classic electronic bones and a raw, sketchy edge.</p>
+  <p class="short">Mostly house: groovy, bassline-focused, built on classic electronic sounds with a raw, sketchy edge. A hip-hop kid who fell into house and hypnotic electronic music, rasaayan keeps digging into unknown and hybrid corners and brings what he finds back to the dancefloor. <b>House and house-techno at the core; when the night turns late, or the room is a techno room, the set shifts into hard groove and its neighbouring sounds.</b></p>
+
+  <div class="cols">
+    <div>
+
+      <div class="section">
+        <div class="label mono"><span>01</span>Residencies and selected sets</div>
+        <ul class="list">
+          <li><span class="room">Kukoo Bar, Pune</span><span class="what"><b>Resident</b> &middot; house, disco, funk &middot; 2026</span></li>
+          <li><span class="room">The Ritz-Carlton, Pune</span><span class="what"><b>Resident</b> &middot; house, prog, downtempo &middot; 2026</span></li>
+          <li><span class="room">Soy Como Soy, Pune</span><span class="what"><b>Opened both 2026 nights</b> for Calm Chor &middot; Mar and Aug</span></li>
+          <li><span class="room">Vault, JW Marriott Pune</span><span class="what">The Bunker &middot; Groove Candy Vol. 13 &middot; <b>7 Feb 2026</b></span></li>
+          <li><span class="room">BNTR rooftop, Pune</span><span class="what">Magnets &amp; Miracles &middot; downtempo set &middot; <b>22 Feb 2026</b></span></li>
+          <li><span class="room">Qora, Pune</span><span class="what"><b>Opened for Quistek</b> &middot; 10 Apr 2026</span></li>
+          <li><span class="room">Dissco.club / The Circle</span><span class="what">By The Pool &middot; golden hour to peak &middot; <b>10 Oct 2026</b></span></li>
+        </ul>
+        <p class="also"><b>Also played:</b> High Spirits (Da High Cookout x Krunk), Room XI (B2B Mr Parker), Swig KP, Swig BHS, The Daily All Day, Maushi bills. <b>Open format:</b> Swig KP and Swig BHS, Zomaland 2025.</p>
+      </div>
+
+      <div class="section">
+        <div class="label mono"><span>02</span>Live A/V</div>
+        <p class="para"><b>Your set becomes a show, not a playback.</b> Real time visuals of the dancefloor, cut and projected back live while he plays. TouchDesigner with Resolume Arena and MadMapper, running on the venue projector or LED wall over HDMI or SDI. The artist runs his own rig. <b>Live visuals are quoted as an add-on to the set fee.</b></p>
+        <div class="offer">
+          <div><b>Live visuals add-on</b>quoted on top of the set fee, self-run rig</div>
+          <div><b>60 to 90 second nightlife film</b>edit of the night for your channels</div>
+          <div><b>Vertical cuts</b>ready for reels and stories</div>
+          <div><b>Collab posts</b>tagged with the venue and artists</div>
+        </div>
+      </div>
+
+      <div class="section" style="margin-bottom:0">
+        <div class="label mono"><span>03</span>Visual work and coverage</div>
+        <p class="para"><b>Creative direction, live visual production and nightlife film</b> for venues and artists through @haustheview, with clients including Tsuki Pune, Cafe Lento, The Daily All Day Pune and ICEX India.</p>
+        <p class="para"><b>Coverage and stills:</b> Boiler Room Pune, Midival Punditz and Karsh Kale, Kiss Nuka at Maushi, and more. <b>Featured in ELLE Gourmet.</b></p>
+      </div>
+
+    </div>
+
+    <div>
+
+      <div class="card">
+        <div class="label mono"><span>04</span>Booking</div>
+        <div class="fee">&#8377;30,000 + GST<small>negotiable. Travel, stay and local transport are not included and are paid by the booker. Live visuals quoted separately.</small></div>
+        <p class="fine">All bookings and communication are by <b>email, through the manager</b>.</p>
+        <a class="mail" href="mailto:rasaayanmusic@gmail.com">rasaayanmusic@gmail.com</a>
+        <div class="contactrow mono">IG <b>@rasaayanmusic</b><br>YT <b>@rasaayanmusic</b></div>
+        <ul class="links">
+          <li><b>Press kit</b><span>rasaayanmusic.github.io/presskit</span></li>
+          <li><b>Set film</b><span>youtu.be/F3qW_3f3S7E</span></li>
+          <li><b>Mixtape</b><span>youtu.be/psQC29FtAzw</span></li>
+        </ul>
+      </div>
+
+      <div class="section" style="margin-top:4.2mm;margin-bottom:0">
+        <div class="label dim mono"><span>05</span>Technical rider</div>
+        <ul class="list">
+          <li style="grid-template-columns: 1fr"><span class="what"><b>Decks</b> &middot; 3 x CDJ-2000NX2 or CDJ-3000</span></li>
+          <li style="grid-template-columns: 1fr"><span class="what"><b>Mixer</b> &middot; 1 x DJM-900NXS2 / V10 / A9</span></li>
+          <li style="grid-template-columns: 1fr"><span class="what"><b>Monitors</b> &middot; 2 x full-range stage monitors</span></li>
+          <li style="grid-template-columns: 1fr"><span class="what"><b>PA</b> &middot; full-range system</span></li>
+        </ul>
+        <p class="also"><b>Own backup:</b> XDJ-RR + DDJ-XP2. <b>A/V:</b> venue projector or LED wall over HDMI or SDI.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer mono">
+    <span><b>rasaayan</b> / booking epk / pune, india</span>
+    <span>one page / 2026 &ndash; 27</span>
+  </div>
+
+</div>
+</body>
+</html>
